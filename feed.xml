@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
+  <id>https://ai-breakingnews.github.io/</id>
+  <title>最新AIニュース（@ai_breakingnews_1）</title>
+  <subtitle>毎朝3分、最新AIを実務目線で</subtitle>
+  <link href="https://ai-breakingnews.github.io/"/>
+  <link rel="self" href="https://ai-breakingnews.github.io/feed.xml"/>
+  <updated>2026-12-12T08:00:44Z</updated>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-12:2026-12-12/03</id>
+    <title>マルチモーダル＝文字・画像・音声などを扱えるAI</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-12-03.html"/>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>文字だけでなく画像も扱えるAIがマルチモーダル。ChatGPTは写真の日本語が苦手なことも</summary>
+    <content type="html">&lt;p&gt;結論：文字だけでなく画像も扱えるAIがマルチモーダル。ChatGPTは写真の日本語が苦手なことも&lt;/p&gt;&lt;ul&gt;&lt;li&gt;OpenAI ヘルプ「ChatGPT 画像入力 FAQ」 &lt;a href="https://help.openai.com/ja-jp/articles/8400551"&gt;https://help.openai.com/ja-jp/articles/8400551&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Google Cloud「マルチモーダル AI とは」 &lt;a href="https://cloud.google.com/use-cases/multimodal-ai?hl=ja"&gt;https://cloud.google.com/use-cases/multimodal-ai?hl=ja&lt;/a&gt;&lt;/li&gt;&lt;li&gt;OpenAI Help Center「ChatGPT Image Inputs FAQ」 &lt;a href="https://help.openai.com/en/articles/8400551"&gt;https://help.openai.com/en/articles/8400551&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-12:2026-12-12/02</id>
+    <title>LINEの「お願い」で、忘年会までのやることを整理</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-12-02.html"/>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>グループトークの「お願い」から、忘年会までのやることの整理を頼める</summary>
+    <content type="html">&lt;p&gt;結論：グループトークの「お願い」から、忘年会までのやることの整理を頼める&lt;/p&gt;&lt;ul&gt;&lt;li&gt;LINEヤフー「いつもの「LINE」のトークルームで「＠Agent i」に話しかけるだけ。友だちと一緒に使えるAI、「お願い」機能を本日より提供開始」 &lt;a href="https://www.lycorp.co.jp/ja/news/release/021041/"&gt;https://www.lycorp.co.jp/ja/news/release/021041/&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Impress Watch「LINE、トークルームのみんなで使えるAI　「お願い」機能」 &lt;a href="https://www.watch.impress.co.jp/docs/news/2162641.html"&gt;https://www.watch.impress.co.jp/docs/news/2162641.html&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-12:2026-12-12/01</id>
+    <title>ChatGPTの新モデルGPT-6.3 Astra、動画と音声を直接理解</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-12-01.html"/>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>GPT-6.3 Astraで、動画や録音の中身を質問。Plus、Pro、Business、EnterpriseのWorkで順次</summary>
+    <content type="html">&lt;p&gt;結論：GPT-6.3 Astraで、動画や録音の中身を質問。Plus、Pro、Business、EnterpriseのWorkで順次&lt;/p&gt;&lt;ul&gt;&lt;li&gt;OpenAI「Introducing GPT‑6.3 Astra」 &lt;a href="https://openai.com/index/introducing-gpt-6-3-astra/"&gt;https://openai.com/index/introducing-gpt-6-3-astra/&lt;/a&gt;&lt;/li&gt;&lt;li&gt;OpenAI Help Center「Analyze uploaded videos with Video Understanding」 &lt;a href="https://help.openai.com/en/articles/20001708"&gt;https://help.openai.com/en/articles/20001708&lt;/a&gt;&lt;/li&gt;&lt;li&gt;OpenAI Help Center「Choosing a model in ChatGPT」 &lt;a href="https://help.openai.com/en/articles/20001354"&gt;https://help.openai.com/en/articles/20001354&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-11:2026-12-11/03</id>
+    <title>AIが書いたかの判定＝ChatGPTに聞いても当てにならない</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-11-03.html"/>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <summary>ChatGPTは、その文章をAIが書いたか知らない。聞いた答えは当てにならない</summary>
+    <content type="html">&lt;p&gt;結論：ChatGPTは、その文章をAIが書いたか知らない。聞いた答えは当てにならない&lt;/p&gt;&lt;ul&gt;&lt;li&gt;OpenAI ヘルプ「学生が AI 生成コンテンツを自分のものとして提出した場合、教育者はどう対応できますか？」 &lt;a href="https://help.openai.com/ja-jp/articles/8313351"&gt;https://help.openai.com/ja-jp/articles/8313351&lt;/a&gt;&lt;/li&gt;&lt;li&gt;OpenAI Help Center「How can educators respond to students presenting AI-generated content as their own?」 &lt;a href="https://help.openai.com/en/articles/8313351"&gt;https://help.openai.com/en/articles/8313351&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-11:2026-12-11/02</id>
+    <title>ChatGPTの学習モードで、資格の練習問題を1問ずつ</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-11-02.html"/>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <summary>ChatGPTの学習モードで、資格の練習問題を1問ずつ出してもらい、理由まで学ぶ</summary>
+    <content type="html">&lt;p&gt;結論：ChatGPTの学習モードで、資格の練習問題を1問ずつ出してもらい、理由まで学ぶ&lt;/p&gt;&lt;ul&gt;&lt;li&gt;OpenAI ヘルプ「ChatGPT で学習モードを使う」 &lt;a href="https://help.openai.com/ja-jp/articles/11780217"&gt;https://help.openai.com/ja-jp/articles/11780217&lt;/a&gt;&lt;/li&gt;&lt;li&gt;OpenAI ヘルプ（英語）「Using study mode in ChatGPT」 &lt;a href="https://help.openai.com/en/articles/11780217"&gt;https://help.openai.com/en/articles/11780217&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-11:2026-12-11/01</id>
+    <title>Googleの検索Live、声の会話に画面の答えも（Gemini 4 Live）</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-11-01.html"/>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <summary>Googleアプリの検索Liveで動画をオンにして聞くと、手順や比較なども画面に</summary>
+    <content type="html">&lt;p&gt;結論：Googleアプリの検索Liveで動画をオンにして聞くと、手順や比較なども画面に&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Google 検索 ヘルプ「検索 Live とリアルタイムで会話する」 &lt;a href="https://support.google.com/websearch/answer/16329036?hl=ja"&gt;https://support.google.com/websearch/answer/16329036?hl=ja&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Google 公式ブログ「Search Live adds new visual responses for your voice conversations.」 &lt;a href="https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"&gt;https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Google 検索 ヘルプ「検索 Live とリアルタイムで会話する（iPhone と iPad）」 &lt;a href="https://support.google.com/websearch/answer/16329036?hl=ja&amp;amp;co=GENIE.Platform%3DiOS"&gt;https://support.google.com/websearch/answer/16329036?hl=ja&amp;amp;co=GENIE.Platform%3DiOS&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-10:2026-12-10/03</id>
+    <title>アプリ連携のアクセス権＝他社アプリにGmailなどの権限を渡すこと</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-10-03.html"/>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <summary>他社アプリとのGmail連携はアクセス権を渡すこと。外してもアプリにコピーが残ることも</summary>
+    <content type="html">&lt;p&gt;結論：他社アプリとのGmail連携はアクセス権を渡すこと。外してもアプリにコピーが残ることも&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Google アカウント ヘルプ「Google アカウントと他のデベロッパーのアプリとのリンクを管理する」 &lt;a href="https://support.google.com/accounts/answer/13533235?hl=ja"&gt;https://support.google.com/accounts/answer/13533235?hl=ja&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Google アカウント ヘルプ「Google アカウントの一部のデータを他のデベロッパーのアプリと安全に共有する方法」 &lt;a href="https://support.google.com/accounts/answer/14013600?hl=ja"&gt;https://support.google.com/accounts/answer/14013600?hl=ja&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-10:2026-12-10/02</id>
+    <title>ClaudeとGmailで、取引先とのやりとりの経緯をまとめる</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-10-02.html"/>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <summary>ClaudeにGmailを探してもらい、取引先との経緯を時系列でまとめる</summary>
+    <content type="html">&lt;p&gt;結論：ClaudeにGmailを探してもらい、取引先との経緯を時系列でまとめる&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Anthropic ヘルプセンター「Google Workspace コネクタを使用する」 &lt;a href="https://support.claude.com/ja/articles/10166901"&gt;https://support.claude.com/ja/articles/10166901&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Anthropic ヘルプセンター（英語）「Use Google Workspace connectors」 &lt;a href="https://support.claude.com/en/articles/10166901"&gt;https://support.claude.com/en/articles/10166901&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-10:2026-12-10/01</id>
+    <title>ChatGPT、他者への暴力の重大な懸念に警告・会話終了・停止</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-10-01.html"/>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <summary>他者への暴力の重大な懸念に警告。解消されなければ会話終了も</summary>
+    <content type="html">&lt;p&gt;結論：他者への暴力の重大な懸念に警告。解消されなければ会話終了も&lt;/p&gt;&lt;ul&gt;&lt;li&gt;OpenAI ヘルプ「暴力に関する懸念により ChatGPT が会話を終了、またはアカウントを一時停止した理由」 &lt;a href="https://help.openai.com/ja-jp/articles/20001424"&gt;https://help.openai.com/ja-jp/articles/20001424&lt;/a&gt;&lt;/li&gt;&lt;li&gt;OpenAI ヘルプ「ChatGPT におけるペアレンタルコントロールの管理」 &lt;a href="https://help.openai.com/ja-jp/articles/12315553"&gt;https://help.openai.com/ja-jp/articles/12315553&lt;/a&gt;&lt;/li&gt;&lt;li&gt;OpenAI 公式「OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm」 &lt;a href="https://openai.com/index/violence-interventions-in-chatgpt"&gt;https://openai.com/index/violence-interventions-in-chatgpt&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-09:2026-12-09/03</id>
+    <title>AIの電子透かし＝対応したAIが画像などに入れる見えない目印</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-09-03.html"/>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <summary>GoogleやChatGPTには、AI画像に見えない目印を入れるしくみ。でも目印なし＝本物とは限らない</summary>
+    <content type="html">&lt;p&gt;結論：GoogleやChatGPTには、AI画像に見えない目印を入れるしくみ。でも目印なし＝本物とは限らない&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Gemini アプリ ヘルプ（Google）「AI 生成の画像、動画、音声を検証する」 &lt;a href="https://support.google.com/gemini/answer/16722517?hl=ja"&gt;https://support.google.com/gemini/answer/16722517?hl=ja&lt;/a&gt;&lt;/li&gt;&lt;li&gt;OpenAI ヘルプ「OpenAI 生成コンテンツの出所シグナル」 &lt;a href="https://help.openai.com/ja-jp/articles/8912793"&gt;https://help.openai.com/ja-jp/articles/8912793&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Gemini アプリ ヘルプ（Google）「Gemini モバイルアプリの利用要件」 &lt;a href="https://support.google.com/gemini/answer/14579026?hl=ja"&gt;https://support.google.com/gemini/answer/14579026?hl=ja&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-09:2026-12-09/02</id>
+    <title>Gemini Liveで、発表の前に声で練習</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-09-02.html"/>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <summary>発表の練習は、Gemini Liveに聞いてもらい、感想と質問も頼む</summary>
+    <content type="html">&lt;p&gt;結論：発表の練習は、Gemini Liveに聞いてもらい、感想と質問も頼む&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Gemini アプリ ヘルプ「Gemini Live で自然に会話する（Android）」 &lt;a href="https://support.google.com/gemini/answer/15274899?hl=ja"&gt;https://support.google.com/gemini/answer/15274899?hl=ja&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Gemini アプリ ヘルプ「Gemini モバイルアプリの利用要件」 &lt;a href="https://support.google.com/gemini/answer/14579026?hl=ja"&gt;https://support.google.com/gemini/answer/14579026?hl=ja&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Gemini アプリ ヘルプ「Gemini アプリのプライバシー ハブ」 &lt;a href="https://support.google.com/gemini/answer/13594961?hl=ja"&gt;https://support.google.com/gemini/answer/13594961?hl=ja&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-09:2026-12-09/01</id>
+    <title>GeminiのNano Banana 3、背景が透明な画像も</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-09-01.html"/>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <summary>Geminiの新画像AI「Nano Banana 3」で、透明な背景の画像も頼めば作れる</summary>
+    <content type="html">&lt;p&gt;結論：Geminiの新画像AI「Nano Banana 3」で、透明な背景の画像も頼めば作れる&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Google公式ブログ「Introducing Nano Banana 3 and a fresh new image experience in Gemini」 &lt;a href="https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"&gt;https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Gemini アプリ ヘルプ「Generate &amp;amp; edit images with Gemini Apps」 &lt;a href="https://support.google.com/gemini/answer/14286560?hl=en"&gt;https://support.google.com/gemini/answer/14286560?hl=en&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Google公式ブログ「Nano Banana 3 brings precise creative control to your images」 &lt;a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"&gt;https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-08:2026-12-08/03</id>
+    <title>ペアレンタルコントロール＝ChatGPTの保護者向け設定</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-08-03.html"/>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <summary>ペアレンタルコントロールは、10代の子のChatGPTの設定を管理する機能。会話は見えない</summary>
+    <content type="html">&lt;p&gt;結論：ペアレンタルコントロールは、10代の子のChatGPTの設定を管理する機能。会話は見えない&lt;/p&gt;&lt;ul&gt;&lt;li&gt;OpenAI ヘルプセンター「ChatGPT におけるペアレンタルコントロールの管理」 &lt;a href="https://help.openai.com/ja-jp/articles/12315553"&gt;https://help.openai.com/ja-jp/articles/12315553&lt;/a&gt;&lt;/li&gt;&lt;li&gt;OpenAI 公式ブログ「ペアレンタル コントロールが登場」 &lt;a href="https://openai.com/ja-JP/index/introducing-parental-controls/"&gt;https://openai.com/ja-JP/index/introducing-parental-controls/&lt;/a&gt;&lt;/li&gt;&lt;li&gt;OpenAI「OpenAI の利用規約」 &lt;a href="https://openai.com/ja-JP/policies/terms-of-use/"&gt;https://openai.com/ja-JP/policies/terms-of-use/&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-08:2026-12-08/02</id>
+    <title>Gemini Notebookで、引き継いだ資料から答えを探す</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-08-02.html"/>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <summary>資料から答えを探す作業は、Gemini Notebookに質問して引用で確かめる</summary>
+    <content type="html">&lt;p&gt;結論：資料から答えを探す作業は、Gemini Notebookに質問して引用で確かめる&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Gemini Notebook ヘルプ（Google）「Gemini Notebook でチャットを使用する」 &lt;a href="https://support.google.com/gemininotebook/answer/16179559?hl=ja"&gt;https://support.google.com/gemininotebook/answer/16179559?hl=ja&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Gemini Notebook ヘルプ（Google）「Gemini Notebook の詳細」 &lt;a href="https://support.google.com/gemininotebook/answer/16164461?hl=ja"&gt;https://support.google.com/gemininotebook/answer/16164461?hl=ja&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Gemini Notebook ヘルプ（Google）「Gemini Notebook でノートブックを作成する」 &lt;a href="https://support.google.com/gemininotebook/answer/16206563?hl=ja"&gt;https://support.google.com/gemininotebook/answer/16206563?hl=ja&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-08:2026-12-08/01</id>
+    <title>LINEのトークにAIを呼べる「お願い」機能、順次提供</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-08-01.html"/>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <summary>LINEのトークで、家族や友だちとAIに相談しながら決められる</summary>
+    <content type="html">&lt;p&gt;結論：LINEのトークで、家族や友だちとAIに相談しながら決められる&lt;/p&gt;&lt;ul&gt;&lt;li&gt;LINEヤフー（ニュースリリース）「いつもの「LINE」のトークルームで「＠Agent i」に話しかけるだけ。友だちと一緒に使えるAI、「お願い」機能を本日より提供開始」 &lt;a href="https://www.lycorp.co.jp/ja/news/release/021041/"&gt;https://www.lycorp.co.jp/ja/news/release/021041/&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Impress Watch「LINE、トークルームのみんなで使えるAI　「お願い」機能」 &lt;a href="https://www.watch.impress.co.jp/docs/news/2162641.html"&gt;https://www.watch.impress.co.jp/docs/news/2162641.html&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-07:2026-12-07/03</id>
+    <title>次の言葉の予測＝ChatGPTが答えを作るしくみ</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-07-03.html"/>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <summary>ChatGPTは次の言葉を予想して答えを作る。だから答えが変わることも</summary>
+    <content type="html">&lt;p&gt;結論：ChatGPTは次の言葉を予想して答えを作る。だから答えが変わることも&lt;/p&gt;&lt;ul&gt;&lt;li&gt;OpenAI ヘルプセンター「ChatGPTと当社の基盤モデルの開発方法」 &lt;a href="https://help.openai.com/ja-jp/articles/7842364-how-chatgpt-and-our-foundation-models-are-developed"&gt;https://help.openai.com/ja-jp/articles/7842364-how-chatgpt-and-our-foundation-models-are-developed&lt;/a&gt;&lt;/li&gt;&lt;li&gt;OpenAI Help Center「How ChatGPT and our foundation models are developed（英語の原文）」 &lt;a href="https://help.openai.com/en/articles/7842364-how-chatgpt-and-our-foundation-models-are-developed"&gt;https://help.openai.com/en/articles/7842364-how-chatgpt-and-our-foundation-models-are-developed&lt;/a&gt;&lt;/li&gt;&lt;li&gt;OpenAI ヘルプセンター「ChatGPT は真実を伝えますか？」 &lt;a href="https://help.openai.com/ja-jp/articles/8313428-does-chatgpt-tell-the-truth"&gt;https://help.openai.com/ja-jp/articles/8313428-does-chatgpt-tell-the-truth&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-07:2026-12-07/02</id>
+    <title>ChatGPTの音声入力で、打ち合わせ直後のメモを下書き</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-07-02.html"/>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <summary>打ち合わせ直後のメモは、ChatGPTに話して下書きしてもらう</summary>
+    <content type="html">&lt;p&gt;結論：打ち合わせ直後のメモは、ChatGPTに話して下書きしてもらう&lt;/p&gt;&lt;ul&gt;&lt;li&gt;OpenAI Help Center「Voice Dictation - FAQ」 &lt;a href="https://help.openai.com/en/articles/12168547-voice-dictation-faq"&gt;https://help.openai.com/en/articles/12168547-voice-dictation-faq&lt;/a&gt;&lt;/li&gt;&lt;li&gt;OpenAI ヘルプセンター「音声入力 - FAQ」 &lt;a href="https://help.openai.com/ja-jp/articles/12168547-voice-dictation-faq"&gt;https://help.openai.com/ja-jp/articles/12168547-voice-dictation-faq&lt;/a&gt;&lt;/li&gt;&lt;li&gt;OpenAI Help Center「ChatGPT — Release Notes」 &lt;a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes"&gt;https://help.openai.com/en/articles/6825453-chatgpt-release-notes&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-07:2026-12-07/01</id>
+    <title>GeminiとGoogleカレンダーで、朝の段取りを下書き</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-07-01.html"/>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <summary>朝の段取りは、GeminiにGoogleカレンダーを見て下書きしてもらう</summary>
+    <content type="html">&lt;p&gt;結論：朝の段取りは、GeminiにGoogleカレンダーを見て下書きしてもらう&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Gemini アプリ ヘルプ（Google）「Gemini Apps でカレンダーの予定を作成、管理する」 &lt;a href="https://support.google.com/gemini/answer/15305236?hl=ja"&gt;https://support.google.com/gemini/answer/15305236?hl=ja&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Gemini アプリ ヘルプ（Google）「Google Workspace アプリを Gemini Apps に接続する」 &lt;a href="https://support.google.com/gemini/answer/15229592?hl=ja"&gt;https://support.google.com/gemini/answer/15229592?hl=ja&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Gemini アプリ ヘルプ（Google）「Gemini でアプリ連携を利用、管理する」 &lt;a href="https://support.google.com/gemini/answer/13695044?hl=ja"&gt;https://support.google.com/gemini/answer/13695044?hl=ja&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-06:2026-12-06/03</id>
+    <title>コンテキストウィンドウ＝Claudeが1つのチャットで扱える量（長さの上限）</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-06-03.html"/>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>Claudeの上限は2種類。長さの上限はコンテキストウィンドウで決まる</summary>
+    <content type="html">&lt;p&gt;結論：Claudeの上限は2種類。長さの上限はコンテキストウィンドウで決まる&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Anthropic ヘルプセンター「使用量と長さの制限はどのように機能しますか？」 &lt;a href="https://support.claude.com/ja/articles/11647753-how-do-usage-and-length-limits-work"&gt;https://support.claude.com/ja/articles/11647753-how-do-usage-and-length-limits-work&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Claude Help Center（Anthropic）「How do usage and length limits work?（英語の原文）」 &lt;a href="https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work"&gt;https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Anthropic ヘルプセンター「有料のClaudeプランのコンテキストウィンドウはどのくらい大きいですか？」 &lt;a href="https://support.claude.com/ja/articles/8606394-how-large-is-the-context-window-on-paid-claude-plans"&gt;https://support.claude.com/ja/articles/8606394-how-large-is-the-context-window-on-paid-claude-plans&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-06:2026-12-06/02</id>
+    <title>ChatGPTのウェブ検索で、商談前の取引先の下調べ</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-06-02.html"/>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>商談前の取引先の下調べは、ChatGPTのウェブ検索で出典つきの表を下書きしてもらう</summary>
+    <content type="html">&lt;p&gt;結論：商談前の取引先の下調べは、ChatGPTのウェブ検索で出典つきの表を下書きしてもらう&lt;/p&gt;&lt;ul&gt;&lt;li&gt;OpenAI ヘルプセンター「ChatGPT でウェブを検索する」 &lt;a href="https://help.openai.com/ja-jp/articles/9237897-chatgpt-search"&gt;https://help.openai.com/ja-jp/articles/9237897-chatgpt-search&lt;/a&gt;&lt;/li&gt;&lt;li&gt;OpenAI Help Center（英語の原文）「Searching the web with ChatGPT」 &lt;a href="https://help.openai.com/en/articles/9237897-chatgpt-search"&gt;https://help.openai.com/en/articles/9237897-chatgpt-search&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-06:2026-12-06/01</id>
+    <title>OpenAIとAnthropic、暗号の弱点を報告し移行を前倒し</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-06-01.html"/>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>一般の人に今すぐの危険はない。でも両社は新しい暗号への移行を急ぐ</summary>
+    <content type="html">&lt;p&gt;結論：一般の人に今すぐの危険はない。でも両社は新しい暗号への移行を急ぐ&lt;/p&gt;&lt;ul&gt;&lt;li&gt;OpenAI（公式）「Joint statement from OpenAI and Anthropic on recent advances in cryptography」 &lt;a href="https://openai.com/index/joint-statement-recent-advances-cryptography/"&gt;https://openai.com/index/joint-statement-recent-advances-cryptography/&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Anthropic（公式）「Joint statement from Anthropic and OpenAI on recent advances in cryptography」 &lt;a href="https://www.anthropic.com/news/joint-statement-cryptography"&gt;https://www.anthropic.com/news/joint-statement-cryptography&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Anthropic（公式・9社の共同声明）「Joint statement on transition to post-quantum cryptography」 &lt;a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"&gt;https://www.anthropic.com/news/joint-statement-post-quantum-cryptography&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+</feed>

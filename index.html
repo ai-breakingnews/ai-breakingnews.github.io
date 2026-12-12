@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>最新AIニュース｜@ai_breakingnews_1</title>
+<meta name="description" content="毎朝3分、最新AIを実務目線で">
+<link rel="alternate" type="application/atom+xml" title="最新AIニュース" href="feed.xml">
+<style>
+:root { --accent: #FFD23F; --ink: #1d1f2b; --sub: #5b5f73; --bg: #fbfaf6; --card: #ffffff; --line: #e7e4da; }
+@media (prefers-color-scheme: dark) {
+  :root { --ink: #f1f1f4; --sub: #b3b6c6; --bg: #14161f; --card: #1d2030; --line: #2c3045; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Hiragino Sans", "Noto Sans JP", system-ui, sans-serif; line-height: 1.7; }
+main { max-width: 640px; margin: 0 auto; padding: 24px 16px 48px; }
+header { text-align: center; }
+header img { width: 112px; height: 112px; border-radius: 50%; border: 4px solid var(--accent); }
+h1 { font-size: 1.5rem; margin: 12px 0 4px; }
+.tag { color: var(--sub); margin: 0 0 20px; }
+.btn { display: block; text-align: center; font-weight: 700; text-decoration: none; padding: 14px 16px; margin: 10px 0; border-radius: 14px; background: var(--card); color: var(--ink); border: 2px solid var(--line); }
+.btn.line { background: #06c755; color: #fff; border-color: #06c755; }
+.btn.guide { background: var(--accent); color: #1d1f2b; border-color: var(--accent); }
+h2 { font-size: 1.1rem; margin: 32px 0 8px; border-left: 6px solid var(--accent); padding-left: 10px; }
+.post { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; margin: 12px 0; }
+.post h3 { font-size: 1.02rem; margin: 2px 0 6px; }
+.post h3 a.title { color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--accent); }
+.chip { display: inline-block; color: #fff; font-weight: 700; font-size: .75rem; padding: 1px 8px; border-radius: 999px; margin-right: 4px; }
+.tag { display: inline-block; background: #fff; border: 2px solid; font-weight: 700; font-size: .72rem; padding: 0 7px; border-radius: 999px; margin-right: 4px; }
+pre { white-space: pre-wrap; word-break: break-word; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; font-size: .9rem; }
+.share { margin-left: 12px; font-size: .9rem; color: var(--sub); }
+.copy { font-weight: 700; border: 2px solid var(--line); background: var(--card); color: var(--ink); border-radius: 10px; padding: 6px 14px; cursor: pointer; }
+.note { color: var(--sub); font-size: .9rem; margin: 0; }
+.schedule { color: var(--sub); font-size: .9rem; margin: -12px 0 16px; }
+.date { color: var(--sub); font-size: .85rem; margin: 0; }
+.point { margin: 0 0 8px; }
+.more { font-weight: 700; color: var(--ink); }
+details { margin-top: 6px; color: var(--sub); font-size: .9rem; }
+details a { color: var(--sub); word-break: break-all; }
+footer { color: var(--sub); font-size: .8rem; margin-top: 32px; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <img src="assets/icon.png" alt="最新AIニュースのアイコン">
+  <h1>最新AIニュース</h1>
+  <p class="tag">毎朝3分、最新AIを実務目線で</p>
+  <p class="schedule">朝：最新AIニュース ／ 昼：AI活用レシピ ／ 夜：AIのキホン</p>
+</header>
+<a class="btn ig" href="https://www.instagram.com/ai_breakingnews_1/" rel="noopener">Instagram @ai_breakingnews_1</a>
+<h2>コピペで使えるプロンプト（最近の「AI活用レシピ」）</h2>
+<p class="note">【 】の中を書き換えて使ってください。社外秘・個人情報は入力しないでください。</p>
+<article class="post recipe">
+  <h3>LINEの「お願い」で、忘年会までのやることを整理</h3>
+  <pre id="prompt0">このトークの内容をもとに、【忘年会】までにやることを整理してください。
+・やること（このトークに出たものだけ）
+・担当（このトークで決まった人。無ければ「未定」）
+・いつまでに（トークに出ていなければ「未定」）
+を箇条書きでまとめてください。トークに無いことは推測で補わないでください。最後に、次に決めることを一つ提案してください。</pre>
+  <button type="button" class="copy" data-target="prompt0">コピーする</button>
+</article>
+<article class="post recipe">
+  <h3>ChatGPTの学習モードで、資格の練習問題を1問ずつ</h3>
+  <pre id="prompt1">これから【資格の名前】の試験勉強を手伝ってください。
+私のレベルは【初めて学ぶ】で、試験は【試験の時期】です。
+【苦手な分野】の問題を、一度に1問ずつ出してください。
+私が答えるまでは、正解を言わないでください。
+答えたら、合っているかと、その理由を段階的に説明してください。
+間違えたときは、次に復習すべきことも教えてください。
+最後に、教材で確かめるべき点を挙げてください。</pre>
+  <button type="button" class="copy" data-target="prompt1">コピーする</button>
+</article>
+<article class="post recipe">
+  <h3>ClaudeとGmailで、取引先とのやりとりの経緯をまとめる</h3>
+  <pre id="prompt2">Gmailで、【取引先の会社名、またはメールアドレスの@以降】とのメールを探してください。
+対象は【期間】のやりとりです。
+見つけたメールから、これまでの経緯を時系列で短くまとめてください。
+最後に、次のことを箇条書きにしてください。
+・決まったこと
+・まだ決まっていないこと
+・相手から頼まれていること
+・こちらがまだ返信していないメール
+・まとめに使ったメールの日付と件名
+メールに書かれていないことは推測で補わず、「不明」と書いてください。
+メールの送信・返信・転送や、下書き・ラベルの変更はしないでください。</pre>
+  <button type="button" class="copy" data-target="prompt2">コピーする</button>
+</article>
+<article class="post recipe">
+  <h3>Gemini Liveで、発表の前に声で練習</h3>
+  <pre id="prompt3">これから【会議での報告】の発表を練習します。
+あなたは聞き手の【部長】になったつもりで聞いてください。
+私が「以上です」と言うまでは、「はい」とだけ返事をしてください。
+「以上です」のあと、短く教えてください。
+1つめ、分かりにくかった所を2つまで。
+2つめ、聞き手から出そうな質問を3つ。
+3つめ、よく伝わった所を1つ。
+聞き取れなかった所は推測で補わず、指摘の前に聞き返してください。</pre>
+  <button type="button" class="copy" data-target="prompt3">コピーする</button>
+</article>
+<article class="post recipe">
+  <h3>Gemini Notebookで、引き継いだ資料から答えを探す</h3>
+  <pre id="prompt4">あなたは資料を読み解くアシスタントです。
+このノートブックの資料をもとに、次の質問に答えてください。
+質問：【知りたいこと（例：納期について、取引先と決めた条件）】
+
+答え方：
+・最初に結論を短く
+・続けて、根拠になった資料名と箇所を箇条書き
+
+守ること：
+・資料に書かれていないことは推測で補わず「資料に記載なし」と書く
+・資料どうしで内容が違うときは、両方を示す
+・質問があいまいなら、先に確認の質問をする</pre>
+  <button type="button" class="copy" data-target="prompt4">コピーする</button>
+</article>
+<h2>最近の投稿（結論と出典）</h2>
+<article class="post">
+  <p class="date"><span class="chip" style="background:#2F6FE0">AIのキホン</span><span class="tag" style="color:#7048E8;border-color:#7048E8">主要AI</span> 2026-12-12</p>
+  <h3><a class="title" href="posts/2026-12-12-03.html">マルチモーダル＝文字・画像・音声などを扱えるAI</a></h3>
+  <p class="point">ひとことで：文字だけでなく画像も扱えるAIがマルチモーダル。ChatGPTは写真の日本語が苦手なことも</p>
+  <a class="more" href="https://www.instagram.com/reel/Dg10xJ9zb3K/" rel="noopener">Instagramで見る →</a> <a class="share" href="https://x.com/intent/post?text=%E3%80%90AI%E3%81%AE%E3%82%AD%E3%83%9B%E3%83%B3%E3%80%91%E3%83%9E%E3%83%AB%E3%83%81%E3%83%A2%E3%83%BC%E3%83%80%E3%83%AB%EF%BC%9D%E6%96%87%E5%AD%97%E3%83%BB%E7%94%BB%E5%83%8F%E3%83%BB%E9%9F%B3%E5%A3%B0%E3%81%AA%E3%81%A9%E3%82%92%E6%89%B1%E3%81%88%E3%82%8BAI&amp;url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDg10xJ9zb3K%2F" rel="noopener">Xでシェア</a>
+  <details><summary>出典</summary><ul><li><a href="https://help.openai.com/ja-jp/articles/8400551" rel="noopener nofollow">OpenAI ヘルプ「ChatGPT 画像入力 FAQ」</a></li><li><a href="https://cloud.google.com/use-cases/multimodal-ai?hl=ja" rel="noopener nofollow">Google Cloud「マルチモーダル AI とは」</a></li><li><a href="https://help.openai.com/en/articles/8400551" rel="noopener nofollow">OpenAI Help Center「ChatGPT Image Inputs FAQ」</a></li></ul></details>
+</article>
+<article class="post">
+  <p class="date"><span class="chip" style="background:#0E9F57">AI活用レシピ</span><span class="tag" style="color:#0C8599;border-color:#0C8599">AIサービス</span> 2026-12-12</p>
+  <h3><a class="title" href="posts/2026-12-12-02.html">LINEの「お願い」で、忘年会までのやることを整理</a></h3>
+  <p class="point">グループトークの「お願い」から、忘年会までのやることの整理を頼める</p>
+  <a class="more" href="https://www.instagram.com/reel/Dg1PLENy8wI/" rel="noopener">Instagramで見る →</a> <a class="share" href="https://x.com/intent/post?text=%E3%80%90AI%E6%B4%BB%E7%94%A8%E3%83%AC%E3%82%B7%E3%83%94%E3%80%91LINE%E3%81%AE%E3%80%8C%E3%81%8A%E9%A1%98%E3%81%84%E3%80%8D%E3%81%A7%E3%80%81%E5%BF%98%E5%B9%B4%E4%BC%9A%E3%81%BE%E3%81%A7%E3%81%AE%E3%82%84%E3%82%8B%E3%81%93%E3%81%A8%E3%82%92%E6%95%B4%E7%90%86&amp;url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDg1PLENy8wI%2F" rel="noopener">Xでシェア</a>
+  <details><summary>出典</summary><ul><li><a href="https://www.lycorp.co.jp/ja/news/release/021041/" rel="noopener nofollow">LINEヤフー「いつもの「LINE」のトークルームで「＠Agent i」に話しかけるだけ。友だちと一緒に使えるAI、「お願い」機能を本日より提供開始」</a></li><li><a href="https://www.watch.impress.co.jp/docs/news/2162641.html" rel="noopener nofollow">Impress Watch「LINE、トークルームのみんなで使えるAI　「お願い」機能」</a></li></ul></details>
+</article>
+<article class="post">
+  <p class="date"><span class="chip" style="background:#E23440">最新AIニュース</span><span class="tag" style="color:#7048E8;border-color:#7048E8">主要AI</span> 2026-12-12</p>
+  <h3><a class="title" href="posts/2026-12-12-01.html">ChatGPTの新モデルGPT-6.3 Astra、動画と音声を直接理解</a></h3>
+  <p class="point">GPT-6.3 Astraで、動画や録音の中身を質問。Plus、Pro、Business、EnterpriseのWorkで順次</p>
+  <a class="more" href="https://www.instagram.com/reel/Dg0rKlGuiuS/" rel="noopener">Instagramで見る →</a> <a class="share" href="https://x.com/intent/post?text=%E3%80%90%E6%9C%80%E6%96%B0AI%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%80%91ChatGPT%E3%81%AE%E6%96%B0%E3%83%A2%E3%83%87%E3%83%ABGPT-6.3+Astra%E3%80%81%E5%8B%95%E7%94%BB%E3%81%A8%E9%9F%B3%E5%A3%B0%E3%82%92%E7%9B%B4%E6%8E%A5%E7%90%86%E8%A7%A3&amp;url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDg0rKlGuiuS%2F" rel="noopener">Xでシェア</a>
+  <details><summary>出典</summary><ul><li><a href="https://openai.com/index/introducing-gpt-6-3-astra/" rel="noopener nofollow">OpenAI「Introducing GPT‑6.3 Astra」</a></li><li><a href="https://help.openai.com/en/articles/20001708" rel="noopener nofollow">OpenAI Help Center「Analyze uploaded videos with Video Understanding」</a></li><li><a href="https://help.openai.com/en/articles/20001354" rel="noopener nofollow">OpenAI Help Center「Choosing a model in ChatGPT」</a></li></ul></details>
+</article>
+<article class="post">
+  <p class="date"><span class="chip" style="background:#2F6FE0">AIのキホン</span><span class="tag" style="color:#7048E8;border-color:#7048E8">主要AI</span> 2026-12-11</p>
+  <h3><a class="title" href="posts/2026-12-11-03.html">AIが書いたかの判定＝ChatGPTに聞いても当てにならない</a></h3>
+  <p class="point">ひとことで：ChatGPTは、その文章をAIが書いたか知らない。聞いた答えは当てにならない</p>
+  <a class="more" href="https://www.instagram.com/reel/DgzQGY0gzku/" rel="noopener">Instagramで見る →</a> <a class="share" href="https://x.com/intent/post?text=%E3%80%90AI%E3%81%AE%E3%82%AD%E3%83%9B%E3%83%B3%E3%80%91AI%E3%81%8C%E6%9B%B8%E3%81%84%E3%81%9F%E3%81%8B%E3%81%AE%E5%88%A4%E5%AE%9A%EF%BC%9DChatGPT%E3%81%AB%E8%81%9E%E3%81%84%E3%81%A6%E3%82%82%E5%BD%93%E3%81%A6%E3%81%AB%E3%81%AA%E3%82%89%E3%81%AA%E3%81%84&amp;url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDgzQGY0gzku%2F" rel="noopener">Xでシェア</a>
+  <details><summary>出典</summary><ul><li><a href="https://help.openai.com/ja-jp/articles/8313351" rel="noopener nofollow">OpenAI ヘルプ「学生が AI 生成コンテンツを自分のものとして提出した場合、教育者はどう対応できますか？」</a></li><li><a href="https://help.openai.com/en/articles/8313351" rel="noopener nofollow">OpenAI Help Center「How can educators respond to students presenting AI-generated content as their own?」</a></li></ul></details>
+</article>
+<article class="post">
+  <p class="date"><span class="chip" style="background:#0E9F57">AI活用レシピ</span><span class="tag" style="color:#7048E8;border-color:#7048E8">主要AI</span> 2026-12-11</p>
+  <h3><a class="title" href="posts/2026-12-11-02.html">ChatGPTの学習モードで、資格の練習問題を1問ずつ</a></h3>
+  <p class="point">ChatGPTの学習モードで、資格の練習問題を1問ずつ出してもらい、理由まで学ぶ</p>
+  <a class="more" href="https://www.instagram.com/reel/DgyqB-yI1Ti/" rel="noopener">Instagramで見る →</a> <a class="share" href="https://x.com/intent/post?text=%E3%80%90AI%E6%B4%BB%E7%94%A8%E3%83%AC%E3%82%B7%E3%83%94%E3%80%91ChatGPT%E3%81%AE%E5%AD%A6%E7%BF%92%E3%83%A2%E3%83%BC%E3%83%89%E3%81%A7%E3%80%81%E8%B3%87%E6%A0%BC%E3%81%AE%E7%B7%B4%E7%BF%92%E5%95%8F%E9%A1%8C%E3%82%921%E5%95%8F%E3%81%9A%E3%81%A4&amp;url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDgyqB-yI1Ti%2F" rel="noopener">Xでシェア</a>
+  <details><summary>出典</summary><ul><li><a href="https://help.openai.com/ja-jp/articles/11780217" rel="noopener nofollow">OpenAI ヘルプ「ChatGPT で学習モードを使う」</a></li><li><a href="https://help.openai.com/en/articles/11780217" rel="noopener nofollow">OpenAI ヘルプ（英語）「Using study mode in ChatGPT」</a></li></ul></details>
+</article>
+<article class="post">
+  <p class="date"><span class="chip" style="background:#E23440">最新AIニュース</span><span class="tag" style="color:#7048E8;border-color:#7048E8">主要AI</span> 2026-12-11</p>
+  <h3><a class="title" href="posts/2026-12-11-01.html">Googleの検索Live、声の会話に画面の答えも（Gemini 4 Live）</a></h3>
+  <p class="point">Googleアプリの検索Liveで動画をオンにして聞くと、手順や比較なども画面に</p>
+  <a class="more" href="https://www.instagram.com/reel/DgyFHkpyZrN/" rel="noopener">Instagramで見る →</a> <a class="share" href="https://x.com/intent/post?text=%E3%80%90%E6%9C%80%E6%96%B0AI%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%80%91Google%E3%81%AE%E6%A4%9C%E7%B4%A2Live%E3%80%81%E5%A3%B0%E3%81%AE%E4%BC%9A%E8%A9%B1%E3%81%AB%E7%94%BB%E9%9D%A2%E3%81%AE%E7%AD%94%E3%81%88%E3%82%82%EF%BC%88Gemini+4+Live%EF%BC%89&amp;url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDgyFHkpyZrN%2F" rel="noopener">Xでシェア</a>
+  <details><summary>出典</summary><ul><li><a href="https://support.google.com/websearch/answer/16329036?hl=ja" rel="noopener nofollow">Google 検索 ヘルプ「検索 Live とリアルタイムで会話する」</a></li><li><a href="https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/" rel="noopener nofollow">Google 公式ブログ「Search Live adds new visual responses for your voice conversations.」</a></li><li><a href="https://support.google.com/websearch/answer/16329036?hl=ja&amp;co=GENIE.Platform%3DiOS" rel="noopener nofollow">Google 検索 ヘルプ「検索 Live とリアルタイムで会話する（iPhone と iPad）」</a></li></ul></details>
+</article>
+<article class="post">
+  <p class="date"><span class="chip" style="background:#2F6FE0">AIのキホン</span><span class="tag" style="color:#495057;border-color:#495057">ルール・安全</span> 2026-12-10</p>
+  <h3><a class="title" href="posts/2026-12-10-03.html">アプリ連携のアクセス権＝他社アプリにGmailなどの権限を渡すこと</a></h3>
+  <p class="point">ひとことで：他社アプリとのGmail連携はアクセス権を渡すこと。外してもアプリにコピーが残ることも</p>
+  <a class="more" href="https://www.instagram.com/reel/DgwrcUFB-EQ/" rel="noopener">Instagramで見る →</a> <a class="share" href="https://x.com/intent/post?text=%E3%80%90AI%E3%81%AE%E3%82%AD%E3%83%9B%E3%83%B3%E3%80%91%E3%82%A2%E3%83%97%E3%83%AA%E9%80%A3%E6%90%BA%E3%81%AE%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E6%A8%A9%EF%BC%9D%E4%BB%96%E7%A4%BE%E3%82%A2%E3%83%97%E3%83%AA%E3%81%ABGmail%E3%81%AA%E3%81%A9%E3%81%AE%E6%A8%A9%E9%99%90%E3%82%92%E6%B8%A1%E3%81%99%E3%81%93%E3%81%A8&amp;url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDgwrcUFB-EQ%2F" rel="noopener">Xでシェア</a>
+  <details><summary>出典</summary><ul><li><a href="https://support.google.com/accounts/answer/13533235?hl=ja" rel="noopener nofollow">Google アカウント ヘルプ「Google アカウントと他のデベロッパーのアプリとのリンクを管理する」</a></li><li><a href="https://support.google.com/accounts/answer/14013600?hl=ja" rel="noopener nofollow">Google アカウント ヘルプ「Google アカウントの一部のデータを他のデベロッパーのアプリと安全に共有する方法」</a></li></ul></details>
+</article>
+<article class="post">
+  <p class="date"><span class="chip" style="background:#0E9F57">AI活用レシピ</span><span class="tag" style="color:#7048E8;border-color:#7048E8">主要AI</span> 2026-12-10</p>
+  <h3><a class="title" href="posts/2026-12-10-02.html">ClaudeとGmailで、取引先とのやりとりの経緯をまとめる</a></h3>
+  <p class="point">ClaudeにGmailを探してもらい、取引先との経緯を時系列でまとめる</p>
+  <a class="more" href="https://www.instagram.com/reel/DgwFgmyK92w/" rel="noopener">Instagramで見る →</a> <a class="share" href="https://x.com/intent/post?text=%E3%80%90AI%E6%B4%BB%E7%94%A8%E3%83%AC%E3%82%B7%E3%83%94%E3%80%91Claude%E3%81%A8Gmail%E3%81%A7%E3%80%81%E5%8F%96%E5%BC%95%E5%85%88%E3%81%A8%E3%81%AE%E3%82%84%E3%82%8A%E3%81%A8%E3%82%8A%E3%81%AE%E7%B5%8C%E7%B7%AF%E3%82%92%E3%81%BE%E3%81%A8%E3%82%81%E3%82%8B&amp;url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDgwFgmyK92w%2F" rel="noopener">Xでシェア</a>
+  <details><summary>出典</summary><ul><li><a href="https://support.claude.com/ja/articles/10166901" rel="noopener nofollow">Anthropic ヘルプセンター「Google Workspace コネクタを使用する」</a></li><li><a href="https://support.claude.com/en/articles/10166901" rel="noopener nofollow">Anthropic ヘルプセンター（英語）「Use Google Workspace connectors」</a></li></ul></details>
+</article>
+<article class="post">
+  <p class="date"><span class="chip" style="background:#E23440">最新AIニュース</span><span class="tag" style="color:#7048E8;border-color:#7048E8">主要AI</span> 2026-12-10</p>
+  <h3><a class="title" href="posts/2026-12-10-01.html">ChatGPT、他者への暴力の重大な懸念に警告・会話終了・停止</a></h3>
+  <p class="point">他者への暴力の重大な懸念に警告。解消されなければ会話終了も</p>
+  <a class="more" href="https://www.instagram.com/reel/DgvhAjMAnQs/" rel="noopener">Instagramで見る →</a> <a class="share" href="https://x.com/intent/post?text=%E3%80%90%E6%9C%80%E6%96%B0AI%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%80%91ChatGPT%E3%80%81%E4%BB%96%E8%80%85%E3%81%B8%E3%81%AE%E6%9A%B4%E5%8A%9B%E3%81%AE%E9%87%8D%E5%A4%A7%E3%81%AA%E6%87%B8%E5%BF%B5%E3%81%AB%E8%AD%A6%E5%91%8A%E3%83%BB%E4%BC%9A%E8%A9%B1%E7%B5%82%E4%BA%86%E3%83%BB%E5%81%9C%E6%AD%A2&amp;url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDgvhAjMAnQs%2F" rel="noopener">Xでシェア</a>
+  <details><summary>出典</summary><ul><li><a href="https://help.openai.com/ja-jp/articles/20001424" rel="noopener nofollow">OpenAI ヘルプ「暴力に関する懸念により ChatGPT が会話を終了、またはアカウントを一時停止した理由」</a></li><li><a href="https://help.openai.com/ja-jp/articles/12315553" rel="noopener nofollow">OpenAI ヘルプ「ChatGPT におけるペアレンタルコントロールの管理」</a></li><li><a href="https://openai.com/index/violence-interventions-in-chatgpt" rel="noopener nofollow">OpenAI 公式「OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm」</a></li></ul></details>
+</article>
+<article class="post">
+  <p class="date"><span class="chip" style="background:#2F6FE0">AIのキホン</span> 2026-12-09</p>
+  <h3><a class="title" href="posts/2026-12-09-03.html">AIの電子透かし＝対応したAIが画像などに入れる見えない目印</a></h3>
+  <p class="point">ひとことで：GoogleやChatGPTには、AI画像に見えない目印を入れるしくみ。でも目印なし＝本物とは限らない</p>
+  <a class="more" href="https://www.instagram.com/reel/DguHJxsPhPF/" rel="noopener">Instagramで見る →</a> <a class="share" href="https://x.com/intent/post?text=%E3%80%90AI%E3%81%AE%E3%82%AD%E3%83%9B%E3%83%B3%E3%80%91AI%E3%81%AE%E9%9B%BB%E5%AD%90%E9%80%8F%E3%81%8B%E3%81%97%EF%BC%9D%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%9FAI%E3%81%8C%E7%94%BB%E5%83%8F%E3%81%AA%E3%81%A9%E3%81%AB%E5%85%A5%E3%82%8C%E3%82%8B%E8%A6%8B%E3%81%88%E3%81%AA%E3%81%84%E7%9B%AE%E5%8D%B0&amp;url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDguHJxsPhPF%2F" rel="noopener">Xでシェア</a>
+  <details><summary>出典</summary><ul><li><a href="https://support.google.com/gemini/answer/16722517?hl=ja" rel="noopener nofollow">Gemini アプリ ヘルプ（Google）「AI 生成の画像、動画、音声を検証する」</a></li><li><a href="https://help.openai.com/ja-jp/articles/8912793" rel="noopener nofollow">OpenAI ヘルプ「OpenAI 生成コンテンツの出所シグナル」</a></li><li><a href="https://support.google.com/gemini/answer/14579026?hl=ja" rel="noopener nofollow">Gemini アプリ ヘルプ（Google）「Gemini モバイルアプリの利用要件」</a></li></ul></details>
+</article>
+<article class="post">
+  <p class="date"><span class="chip" style="background:#0E9F57">AI活用レシピ</span><span class="tag" style="color:#7048E8;border-color:#7048E8">主要AI</span> 2026-12-09</p>
+  <h3><a class="title" href="posts/2026-12-09-02.html">Gemini Liveで、発表の前に声で練習</a></h3>
+  <p class="point">発表の練習は、Gemini Liveに聞いてもらい、感想と質問も頼む</p>
+  <a class="more" href="https://www.instagram.com/reel/DgthLBAIgxu/" rel="noopener">Instagramで見る →</a> <a class="share" href="https://x.com/intent/post?text=%E3%80%90AI%E6%B4%BB%E7%94%A8%E3%83%AC%E3%82%B7%E3%83%94%E3%80%91Gemini+Live%E3%81%A7%E3%80%81%E7%99%BA%E8%A1%A8%E3%81%AE%E5%89%8D%E3%81%AB%E5%A3%B0%E3%81%A7%E7%B7%B4%E7%BF%92&amp;url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDgthLBAIgxu%2F" rel="noopener">Xでシェア</a>
+  <details><summary>出典</summary><ul><li><a href="https://support.google.com/gemini/answer/15274899?hl=ja" rel="noopener nofollow">Gemini アプリ ヘルプ「Gemini Live で自然に会話する（Android）」</a></li><li><a href="https://support.google.com/gemini/answer/14579026?hl=ja" rel="noopener nofollow">Gemini アプリ ヘルプ「Gemini モバイルアプリの利用要件」</a></li><li><a href="https://support.google.com/gemini/answer/13594961?hl=ja" rel="noopener nofollow">Gemini アプリ ヘルプ「Gemini アプリのプライバシー ハブ」</a></li></ul></details>
+</article>
+<article class="post">
+  <p class="date"><span class="chip" style="background:#E23440">最新AIニュース</span><span class="tag" style="color:#7048E8;border-color:#7048E8">主要AI</span> 2026-12-09</p>
+  <h3><a class="title" href="posts/2026-12-09-01.html">GeminiのNano Banana 3、背景が透明な画像も</a></h3>
+  <p class="point">Geminiの新画像AI「Nano Banana 3」で、透明な背景の画像も頼めば作れる</p>
+  <a class="more" href="https://www.instagram.com/reel/Dgs7Vv-gQEU/" rel="noopener">Instagramで見る →</a> <a class="share" href="https://x.com/intent/post?text=%E3%80%90%E6%9C%80%E6%96%B0AI%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%80%91Gemini%E3%81%AENano+Banana+3%E3%80%81%E8%83%8C%E6%99%AF%E3%81%8C%E9%80%8F%E6%98%8E%E3%81%AA%E7%94%BB%E5%83%8F%E3%82%82&amp;url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDgs7Vv-gQEU%2F" rel="noopener">Xでシェア</a>
+  <details><summary>出典</summary><ul><li><a href="https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/" rel="noopener nofollow">Google公式ブログ「Introducing Nano Banana 3 and a fresh new image experience in Gemini」</a></li><li><a href="https://support.google.com/gemini/answer/14286560?hl=en" rel="noopener nofollow">Gemini アプリ ヘルプ「Generate &amp; edit images with Gemini Apps」</a></li><li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" rel="noopener nofollow">Google公式ブログ「Nano Banana 3 brings precise creative control to your images」</a></li></ul></details>
+</article>
+<article class="post">
+  <p class="date"><span class="chip" style="background:#2F6FE0">AIのキホン</span><span class="tag" style="color:#7048E8;border-color:#7048E8">主要AI</span> 2026-12-08</p>
+  <h3><a class="title" href="posts/2026-12-08-03.html">ペアレンタルコントロール＝ChatGPTの保護者向け設定</a></h3>
+  <p class="point">ひとことで：ペアレンタルコントロールは、10代の子のChatGPTの設定を管理する機能。会話は見えない</p>
+  <a class="more" href="https://www.instagram.com/reel/Dgrhk26Swsr/" rel="noopener">Instagramで見る →</a> <a class="share" href="https://x.com/intent/post?text=%E3%80%90AI%E3%81%AE%E3%82%AD%E3%83%9B%E3%83%B3%E3%80%91%E3%83%9A%E3%82%A2%E3%83%AC%E3%83%B3%E3%82%BF%E3%83%AB%E3%82%B3%E3%83%B3%E3%83%88%E3%83%AD%E3%83%BC%E3%83%AB%EF%BC%9DChatGPT%E3%81%AE%E4%BF%9D%E8%AD%B7%E8%80%85%E5%90%91%E3%81%91%E8%A8%AD%E5%AE%9A&amp;url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDgrhk26Swsr%2F" rel="noopener">Xでシェア</a>
+  <details><summary>出典</summary><ul><li><a href="https://help.openai.com/ja-jp/articles/12315553" rel="noopener nofollow">OpenAI ヘルプセンター「ChatGPT におけるペアレンタルコントロールの管理」</a></li><li><a href="https://openai.com/ja-JP/index/introducing-parental-controls/" rel="noopener nofollow">OpenAI 公式ブログ「ペアレンタル コントロールが登場」</a></li><li><a href="https://openai.com/ja-JP/policies/terms-of-use/" rel="noopener nofollow">OpenAI「OpenAI の利用規約」</a></li></ul></details>
+</article>
+<article class="post">
+  <p class="date"><span class="chip" style="background:#0E9F57">AI活用レシピ</span><span class="tag" style="color:#7048E8;border-color:#7048E8">主要AI</span> 2026-12-08</p>
+  <h3><a class="title" href="posts/2026-12-08-02.html">Gemini Notebookで、引き継いだ資料から答えを探す</a></h3>
+  <p class="point">資料から答えを探す作業は、Gemini Notebookに質問して引用で確かめる</p>
+  <a class="more" href="https://www.instagram.com/reel/Dgq7-oipu_e/" rel="noopener">Instagramで見る →</a> <a class="share" href="https://x.com/intent/post?text=%E3%80%90AI%E6%B4%BB%E7%94%A8%E3%83%AC%E3%82%B7%E3%83%94%E3%80%91Gemini+Notebook%E3%81%A7%E3%80%81%E5%BC%95%E3%81%8D%E7%B6%99%E3%81%84%E3%81%A0%E8%B3%87%E6%96%99%E3%81%8B%E3%82%89%E7%AD%94%E3%81%88%E3%82%92%E6%8E%A2%E3%81%99&amp;url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDgq7-oipu_e%2F" rel="noopener">Xでシェア</a>
+  <details><summary>出典</summary><ul><li><a href="https://support.google.com/gemininotebook/answer/16179559?hl=ja" rel="noopener nofollow">Gemini Notebook ヘルプ（Google）「Gemini Notebook でチャットを使用する」</a></li><li><a href="https://support.google.com/gemininotebook/answer/16164461?hl=ja" rel="noopener nofollow">Gemini Notebook ヘルプ（Google）「Gemini Notebook の詳細」</a></li><li><a href="https://support.google.com/gemininotebook/answer/16206563?hl=ja" rel="noopener nofollow">Gemini Notebook ヘルプ（Google）「Gemini Notebook でノートブックを作成する」</a></li></ul></details>
+</article>
+<article class="post">
+  <p class="date"><span class="chip" style="background:#E23440">最新AIニュース</span><span class="tag" style="color:#0C8599;border-color:#0C8599">AIサービス</span> 2026-12-08</p>
+  <h3><a class="title" href="posts/2026-12-08-01.html">LINEのトークにAIを呼べる「お願い」機能、順次提供</a></h3>
+  <p class="point">LINEのトークで、家族や友だちとAIに相談しながら決められる</p>
+  <a class="more" href="https://www.instagram.com/reel/DgqXFHohK7y/" rel="noopener">Instagramで見る →</a> <a class="share" href="https://x.com/intent/post?text=%E3%80%90%E6%9C%80%E6%96%B0AI%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%80%91LINE%E3%81%AE%E3%83%88%E3%83%BC%E3%82%AF%E3%81%ABAI%E3%82%92%E5%91%BC%E3%81%B9%E3%82%8B%E3%80%8C%E3%81%8A%E9%A1%98%E3%81%84%E3%80%8D%E6%A9%9F%E8%83%BD%E3%80%81%E9%A0%86%E6%AC%A1%E6%8F%90%E4%BE%9B&amp;url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDgqXFHohK7y%2F" rel="noopener">Xでシェア</a>
+  <details><summary>出典</summary><ul><li><a href="https://www.lycorp.co.jp/ja/news/release/021041/" rel="noopener nofollow">LINEヤフー（ニュースリリース）「いつもの「LINE」のトークルームで「＠Agent i」に話しかけるだけ。友だちと一緒に使えるAI、「お願い」機能を本日より提供開始」</a></li><li><a href="https://www.watch.impress.co.jp/docs/news/2162641.html" rel="noopener nofollow">Impress Watch「LINE、トークルームのみんなで使えるAI　「お願い」機能」</a></li></ul></details>
+</article>
+<article class="post">
+  <p class="date"><span class="chip" style="background:#2F6FE0">AIのキホン</span><span class="tag" style="color:#7048E8;border-color:#7048E8">主要AI</span> 2026-12-07</p>
+  <h3><a class="title" href="posts/2026-12-07-03.html">次の言葉の予測＝ChatGPTが答えを作るしくみ</a></h3>
+  <p class="point">ひとことで：ChatGPTは次の言葉を予想して答えを作る。だから答えが変わることも</p>
+  <a class="more" href="https://www.instagram.com/reel/Dgo9jFQBnQl/" rel="noopener">Instagramで見る →</a> <a class="share" href="https://x.com/intent/post?text=%E3%80%90AI%E3%81%AE%E3%82%AD%E3%83%9B%E3%83%B3%E3%80%91%E6%AC%A1%E3%81%AE%E8%A8%80%E8%91%89%E3%81%AE%E4%BA%88%E6%B8%AC%EF%BC%9DChatGPT%E3%81%8C%E7%AD%94%E3%81%88%E3%82%92%E4%BD%9C%E3%82%8B%E3%81%97%E3%81%8F%E3%81%BF&amp;url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDgo9jFQBnQl%2F" rel="noopener">Xでシェア</a>
+  <details><summary>出典</summary><ul><li><a href="https://help.openai.com/ja-jp/articles/7842364-how-chatgpt-and-our-foundation-models-are-developed" rel="noopener nofollow">OpenAI ヘルプセンター「ChatGPTと当社の基盤モデルの開発方法」</a></li><li><a href="https://help.openai.com/en/articles/7842364-how-chatgpt-and-our-foundation-models-are-developed" rel="noopener nofollow">OpenAI Help Center「How ChatGPT and our foundation models are developed（英語の原文）」</a></li><li><a href="https://help.openai.com/ja-jp/articles/8313428-does-chatgpt-tell-the-truth" rel="noopener nofollow">OpenAI ヘルプセンター「ChatGPT は真実を伝えますか？」</a></li></ul></details>
+</article>
+<article class="post">
+  <p class="date"><span class="chip" style="background:#0E9F57">AI活用レシピ</span><span class="tag" style="color:#7048E8;border-color:#7048E8">主要AI</span> 2026-12-07</p>
+  <h3><a class="title" href="posts/2026-12-07-02.html">ChatGPTの音声入力で、打ち合わせ直後のメモを下書き</a></h3>
+  <p class="point">打ち合わせ直後のメモは、ChatGPTに話して下書きしてもらう</p>
+  <a class="more" href="https://www.instagram.com/reel/DgoXNpvpUpq/" rel="noopener">Instagramで見る →</a> <a class="share" href="https://x.com/intent/post?text=%E3%80%90AI%E6%B4%BB%E7%94%A8%E3%83%AC%E3%82%B7%E3%83%94%E3%80%91ChatGPT%E3%81%AE%E9%9F%B3%E5%A3%B0%E5%85%A5%E5%8A%9B%E3%81%A7%E3%80%81%E6%89%93%E3%81%A1%E5%90%88%E3%82%8F%E3%81%9B%E7%9B%B4%E5%BE%8C%E3%81%AE%E3%83%A1%E3%83%A2%E3%82%92%E4%B8%8B%E6%9B%B8%E3%81%8D&amp;url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDgoXNpvpUpq%2F" rel="noopener">Xでシェア</a>
+  <details><summary>出典</summary><ul><li><a href="https://help.openai.com/en/articles/12168547-voice-dictation-faq" rel="noopener nofollow">OpenAI Help Center「Voice Dictation - FAQ」</a></li><li><a href="https://help.openai.com/ja-jp/articles/12168547-voice-dictation-faq" rel="noopener nofollow">OpenAI ヘルプセンター「音声入力 - FAQ」</a></li><li><a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes" rel="noopener nofollow">OpenAI Help Center「ChatGPT — Release Notes」</a></li></ul></details>
+</article>
+<article class="post">
+  <p class="date"><span class="chip" style="background:#0E9F57">AI活用レシピ</span><span class="tag" style="color:#7048E8;border-color:#7048E8">主要AI</span> 2026-12-07</p>
+  <h3><a class="title" href="posts/2026-12-07-01.html">GeminiとGoogleカレンダーで、朝の段取りを下書き</a></h3>
+  <p class="point">朝の段取りは、GeminiにGoogleカレンダーを見て下書きしてもらう</p>
+  <a class="more" href="https://www.instagram.com/reel/DgnxzFnCWUW/" rel="noopener">Instagramで見る →</a> <a class="share" href="https://x.com/intent/post?text=%E3%80%90AI%E6%B4%BB%E7%94%A8%E3%83%AC%E3%82%B7%E3%83%94%E3%80%91Gemini%E3%81%A8Google%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E3%81%A7%E3%80%81%E6%9C%9D%E3%81%AE%E6%AE%B5%E5%8F%96%E3%82%8A%E3%82%92%E4%B8%8B%E6%9B%B8%E3%81%8D&amp;url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDgnxzFnCWUW%2F" rel="noopener">Xでシェア</a>
+  <details><summary>出典</summary><ul><li><a href="https://support.google.com/gemini/answer/15305236?hl=ja" rel="noopener nofollow">Gemini アプリ ヘルプ（Google）「Gemini Apps でカレンダーの予定を作成、管理する」</a></li><li><a href="https://support.google.com/gemini/answer/15229592?hl=ja" rel="noopener nofollow">Gemini アプリ ヘルプ（Google）「Google Workspace アプリを Gemini Apps に接続する」</a></li><li><a href="https://support.google.com/gemini/answer/13695044?hl=ja" rel="noopener nofollow">Gemini アプリ ヘルプ（Google）「Gemini でアプリ連携を利用、管理する」</a></li></ul></details>
+</article>
+<article class="post">
+  <p class="date"><span class="chip" style="background:#2F6FE0">AIのキホン</span><span class="tag" style="color:#7048E8;border-color:#7048E8">主要AI</span> 2026-12-06</p>
+  <h3><a class="title" href="posts/2026-12-06-03.html">コンテキストウィンドウ＝Claudeが1つのチャットで扱える量（長さの上限）</a></h3>
+  <p class="point">ひとことで：Claudeの上限は2種類。長さの上限はコンテキストウィンドウで決まる</p>
+  <a class="more" href="https://www.instagram.com/reel/DgmYt4ChXk5/" rel="noopener">Instagramで見る →</a> <a class="share" href="https://x.com/intent/post?text=%E3%80%90AI%E3%81%AE%E3%82%AD%E3%83%9B%E3%83%B3%E3%80%91%E3%82%B3%E3%83%B3%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88%E3%82%A6%E3%82%A3%E3%83%B3%E3%83%89%E3%82%A6%EF%BC%9DClaude%E3%81%8C1%E3%81%A4%E3%81%AE%E3%83%81%E3%83%A3%E3%83%83%E3%83%88%E3%81%A7%E6%89%B1%E3%81%88%E3%82%8B%E9%87%8F%EF%BC%88%E9%95%B7%E3%81%95%E3%81%AE%E4%B8%8A%E9%99%90%EF%BC%89&amp;url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDgmYt4ChXk5%2F" rel="noopener">Xでシェア</a>
+  <details><summary>出典</summary><ul><li><a href="https://support.claude.com/ja/articles/11647753-how-do-usage-and-length-limits-work" rel="noopener nofollow">Anthropic ヘルプセンター「使用量と長さの制限はどのように機能しますか？」</a></li><li><a href="https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work" rel="noopener nofollow">Claude Help Center（Anthropic）「How do usage and length limits work?（英語の原文）」</a></li><li><a href="https://support.claude.com/ja/articles/8606394-how-large-is-the-context-window-on-paid-claude-plans" rel="noopener nofollow">Anthropic ヘルプセンター「有料のClaudeプランのコンテキストウィンドウはどのくらい大きいですか？」</a></li></ul></details>
+</article>
+<article class="post">
+  <p class="date"><span class="chip" style="background:#0E9F57">AI活用レシピ</span><span class="tag" style="color:#7048E8;border-color:#7048E8">主要AI</span> 2026-12-06</p>
+  <h3><a class="title" href="posts/2026-12-06-02.html">ChatGPTのウェブ検索で、商談前の取引先の下調べ</a></h3>
+  <p class="point">商談前の取引先の下調べは、ChatGPTのウェブ検索で出典つきの表を下書きしてもらう</p>
+  <a class="more" href="https://www.instagram.com/reel/DglyzaAhi0E/" rel="noopener">Instagramで見る →</a> <a class="share" href="https://x.com/intent/post?text=%E3%80%90AI%E6%B4%BB%E7%94%A8%E3%83%AC%E3%82%B7%E3%83%94%E3%80%91ChatGPT%E3%81%AE%E3%82%A6%E3%82%A7%E3%83%96%E6%A4%9C%E7%B4%A2%E3%81%A7%E3%80%81%E5%95%86%E8%AB%87%E5%89%8D%E3%81%AE%E5%8F%96%E5%BC%95%E5%85%88%E3%81%AE%E4%B8%8B%E8%AA%BF%E3%81%B9&amp;url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDglyzaAhi0E%2F" rel="noopener">Xでシェア</a>
+  <details><summary>出典</summary><ul><li><a href="https://help.openai.com/ja-jp/articles/9237897-chatgpt-search" rel="noopener nofollow">OpenAI ヘルプセンター「ChatGPT でウェブを検索する」</a></li><li><a href="https://help.openai.com/en/articles/9237897-chatgpt-search" rel="noopener nofollow">OpenAI Help Center（英語の原文）「Searching the web with ChatGPT」</a></li></ul></details>
+</article>
+<article class="post">
+  <p class="date"><span class="chip" style="background:#E23440">最新AIニュース</span><span class="tag" style="color:#495057;border-color:#495057">ルール・安全</span> 2026-12-06</p>
+  <h3><a class="title" href="posts/2026-12-06-01.html">OpenAIとAnthropic、暗号の弱点を報告し移行を前倒し</a></h3>
+  <p class="point">一般の人に今すぐの危険はない。でも両社は新しい暗号への移行を急ぐ</p>
+  <a class="more" href="https://www.instagram.com/reel/DglNcwlibul/" rel="noopener">Instagramで見る →</a> <a class="share" href="https://x.com/intent/post?text=%E3%80%90%E6%9C%80%E6%96%B0AI%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%80%91OpenAI%E3%81%A8Anthropic%E3%80%81%E6%9A%97%E5%8F%B7%E3%81%AE%E5%BC%B1%E7%82%B9%E3%82%92%E5%A0%B1%E5%91%8A%E3%81%97%E7%A7%BB%E8%A1%8C%E3%82%92%E5%89%8D%E5%80%92%E3%81%97&amp;url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDglNcwlibul%2F" rel="noopener">Xでシェア</a>
+  <details><summary>出典</summary><ul><li><a href="https://openai.com/index/joint-statement-recent-advances-cryptography/" rel="noopener nofollow">OpenAI（公式）「Joint statement from OpenAI and Anthropic on recent advances in cryptography」</a></li><li><a href="https://www.anthropic.com/news/joint-statement-cryptography" rel="noopener nofollow">Anthropic（公式）「Joint statement from Anthropic and OpenAI on recent advances in cryptography」</a></li><li><a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography" rel="noopener nofollow">Anthropic（公式・9社の共同声明）「Joint statement on transition to post-quantum cryptography」</a></li></ul></details>
+</article>
+<footer>
+  <p>このページと投稿は、AIを活用して作成しています。内容は各投稿の時点の情報です。出典のリンク先もあわせてご確認ください。</p>
+  <p>最終更新: 2026/12/12 08:00 ／ <a href="feed.xml">RSS（Atom）フィード</a> ／ <a href="privacy.html">プライバシーポリシー</a> ／ <a href="terms.html">利用規約</a></p>
+</footer>
+</main>
+<script>
+document.querySelectorAll("button.copy").forEach(function (b) {
+  b.addEventListener("click", function () {
+    var t = document.getElementById(b.dataset.target);
+    if (!t || !navigator.clipboard) return;
+    navigator.clipboard.writeText(t.textContent).then(function () { b.textContent = "コピーしました"; });
+  });
+});
+</script>
+</body>
+</html>

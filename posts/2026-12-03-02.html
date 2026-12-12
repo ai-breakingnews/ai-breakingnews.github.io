@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claudeのスライド機能で、報告スライドのたたき台｜AI活用レシピ</title>
+<meta name="description" content="定例会議の報告スライドは、メモを渡してClaudeにたたき台を作ってもらう">
+<link rel="canonical" href="https://ai-breakingnews.github.io/posts/2026-12-03-02.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Claudeのスライド機能で、報告スライドのたたき台｜AI活用レシピ">
+<meta property="og:description" content="定例会議の報告スライドは、メモを渡してClaudeにたたき台を作ってもらう">
+<meta property="og:url" content="https://ai-breakingnews.github.io/posts/2026-12-03-02.html">
+<meta property="og:image" content="https://ai-breakingnews.github.io/assets/icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Claudeのスライド機能で、報告スライドのたたき台", "description": "定例会議の報告スライドは、メモを渡してClaudeにたたき台を作ってもらう", "datePublished": "2026-12-03", "inLanguage": "ja", "author": {"@type": "Organization", "name": "最新AIニュース"}, "mainEntityOfPage": "https://ai-breakingnews.github.io/posts/2026-12-03-02.html"}</script>
+<style>
+:root { --ink: #1d1f2b; --sub: #5b5f73; --bg: #fbfaf6; --card: #ffffff; --line: #e7e4da; --accent: #FFD23F; }
+@media (prefers-color-scheme: dark) { :root { --ink: #f1f1f4; --sub: #b3b6c6; --bg: #14161f; --card: #1d2030; --line: #2c3045; } }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Hiragino Sans", "Noto Sans JP", system-ui, sans-serif; line-height: 1.8; }
+main { max-width: 680px; margin: 0 auto; padding: 20px 16px 48px; }
+.chip { display: inline-block; color: #fff; background: #0E9F57; font-weight: 700; font-size: .8rem; padding: 2px 10px; border-radius: 999px; }
+.tag { display: inline-block; background: #fff; border: 2px solid; font-weight: 700; font-size: .78rem; padding: 0 9px; border-radius: 999px; }
+.date { color: var(--sub); font-size: .85rem; }
+h1 { font-size: 1.35rem; margin: 8px 0 4px; }
+.lead { color: var(--sub); }
+h2 { font-size: 1.05rem; margin: 26px 0 6px; border-left: 6px solid #0E9F57; padding-left: 10px; }
+p { margin: 4px 0; }
+pre { white-space: pre-wrap; word-break: break-word; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px; }
+.btn, .copy { display: inline-block; margin: 8px 8px 0 0; font-weight: 700; text-decoration: none; padding: 10px 14px; border-radius: 12px; border: 2px solid var(--line); background: var(--card); color: var(--ink); cursor: pointer; font-size: .95rem; }
+ul { padding-left: 1.2em; } li a { color: var(--sub); word-break: break-all; }
+footer { color: var(--sub); font-size: .8rem; margin-top: 32px; }
+textarea { position: absolute; left: -9999px; }
+</style>
+</head>
+<body>
+<main>
+<p><span class="chip">AI活用レシピ</span> <span class="tag" style="color:#7048E8;border-color:#7048E8">主要AI</span> <span class="date">2026-12-03</span></p>
+<h1>Claudeのスライド機能で、報告スライドのたたき台</h1>
+<p class="lead">【AI活用レシピ｜主要AI】 Claudeでスライドを作るやり方
+報告スライドのたたき台、メモから作ってもらいませんか？無料プランでも試せます（使える量に上限あり）</p>
+<a class="btn" href="https://www.instagram.com/reel/DgeENkJiuiB/" rel="noopener">Instagram で動画を見る</a>
+<h2>結論</h2>
+<p>定例会議の報告スライドは、メモを渡してClaudeにたたき台を作ってもらう</p>
+<h2>こんな場面で</h2>
+<p>〈定例会議の進捗報告〉</p>
+<p>これまで：白紙のスライドで構成から考え、文字を打ち込んでいく</p>
+<p>これから：メモを渡してたたき台を作ってもらい、確かめて直す</p>
+<p>〈社内勉強会の発表〉</p>
+<p>これまで：話す中身は決まっているのに、スライド作りで手が止まる</p>
+<p>これから：要点の箇条書きを渡し、スライドの形にしてもらう</p>
+<h2>使う機能</h2>
+<p>・Claude Slidesは、メモやレポートからプレゼンを作れる</p>
+<p>・Freeを含むすべてのプランで使える（使える量に上限あり）</p>
+<p>・スライドは直接直せて、PowerPointやPDFに書き出せる</p>
+<h2>やり方</h2>
+<p>1. 設定＞機能で、ファイル作成の設定をオン</p>
+<p>2. Web・デスクトップ版のメッセージ欄で「出力」→スライド</p>
+<p>3. メモを貼って送り、確かめてから書き出す</p>
+<h2>コピーして使えるプロンプト（【 】を書き換えて使ってください）</h2>
+<pre id="prompt">あなたは社内資料づくりのアシスタントです。下のメモをもとに、【会議の名前（例: 月例の部内会議）】で使う報告スライドのたたき台を作ってください。
+
+・枚数は【例: 5枚】くらい。最初はタイトル、最後は「次にやること」
+・各スライドは、見出しと箇条書き（3つまで）
+・聞き手は【例: 部長とチームのメンバー】
+
+守ること
+・数字・日付・名前は、メモにあるものだけを使う。推測で補ったり、計算で増やしたりしない
+・メモから分からないところは「要確認」と書く
+・分からない点があれば、作る前に質問する
+
+【ここに報告のメモを貼る】</pre>
+<button type="button" class="copy" data-target="prompt">プロンプトをコピー</button>
+<h2>注意点</h2>
+<p>・社外秘・個人情報は入れない。会社のルールに従って使う</p>
+<p>・Freeは使える量に上限あり（5時間ごと・毎週）</p>
+<p>・会社のTeam・Enterpriseは、管理者が組織設定でオンにする</p>
+<h2>出典</h2>
+<ul><li><a href="https://support.claude.com/ja/articles/17153992" rel="noopener nofollow">Anthropicヘルプセンター「アーティファクトとは何ですか？また、どのように使用しますか？」</a></li><li><a href="https://support.claude.com/ja/articles/12138966" rel="noopener nofollow">Anthropicヘルプセンター「リリースノート」</a></li><li><a href="https://support.claude.com/en/articles/17153992" rel="noopener nofollow">Claude Help Center（英語版）「What are artifacts and how do I use them?」</a></li><li><a href="https://claude.com/pricing" rel="noopener nofollow">Claude by Anthropic「プランと料金」</a></li></ul>
+<button type="button" class="copy" data-target="note">note に貼る用の本文をコピー</button>
+<textarea id="note" readonly>【AI活用レシピ｜主要AI】
+Claudeでスライドを作るやり方
+報告スライドのたたき台、メモから作ってもらいませんか？無料プランでも試せます（使える量に上限あり）
+
+■ 結論
+定例会議の報告スライドは、メモを渡してClaudeにたたき台を作ってもらう
+
+■ こんな場面で
+〈定例会議の進捗報告〉
+これまで：白紙のスライドで構成から考え、文字を打ち込んでいく
+これから：メモを渡してたたき台を作ってもらい、確かめて直す
+〈社内勉強会の発表〉
+これまで：話す中身は決まっているのに、スライド作りで手が止まる
+これから：要点の箇条書きを渡し、スライドの形にしてもらう
+
+■ 使う機能
+・Claude Slidesは、メモやレポートからプレゼンを作れる
+・Freeを含むすべてのプランで使える（使える量に上限あり）
+・スライドは直接直せて、PowerPointやPDFに書き出せる
+
+■ やり方
+1. 設定＞機能で、ファイル作成の設定をオン
+2. Web・デスクトップ版のメッセージ欄で「出力」→スライド
+3. メモを貼って送り、確かめてから書き出す
+
+■ コピーして使えるプロンプト（【 】を書き換えて使ってください）
+あなたは社内資料づくりのアシスタントです。下のメモをもとに、【会議の名前（例: 月例の部内会議）】で使う報告スライドのたたき台を作ってください。
+
+・枚数は【例: 5枚】くらい。最初はタイトル、最後は「次にやること」
+・各スライドは、見出しと箇条書き（3つまで）
+・聞き手は【例: 部長とチームのメンバー】
+
+守ること
+・数字・日付・名前は、メモにあるものだけを使う。推測で補ったり、計算で増やしたりしない
+・メモから分からないところは「要確認」と書く
+・分からない点があれば、作る前に質問する
+
+【ここに報告のメモを貼る】
+
+■ 注意点
+・社外秘・個人情報は入れない。会社のルールに従って使う
+・Freeは使える量に上限あり（5時間ごと・毎週）
+・会社のTeam・Enterpriseは、管理者が組織設定でオンにする
+
+■ 出典
+・Anthropicヘルプセンター「アーティファクトとは何ですか？また、どのように使用しますか？」
+https://support.claude.com/ja/articles/17153992
+・Anthropicヘルプセンター「リリースノート」
+https://support.claude.com/ja/articles/12138966
+・Claude Help Center（英語版）「What are artifacts and how do I use them?」
+https://support.claude.com/en/articles/17153992
+
+■ 動画で見る（Instagram）
+https://www.instagram.com/reel/DgeENkJiuiB/
+
+※AIを活用して作成し、出典を確認して公開しています。2026-12-03 時点の情報です。
+毎日の投稿は Instagram @ai_breakingnews_1 で配信しています。
+https://ai-breakingnews.github.io/posts/2026-12-03-02.html</textarea>
+<footer>
+<p>※この記事は AI を活用して作成し、出典を確認して公開しています。2026-12-03 時点の情報です。最新の状況は出典をご確認ください。</p>
+<p><a href="../">← 最新AIニュース のトップへ</a> ／ <a href="../privacy.html">プライバシーポリシー</a></p>
+</footer>
+</main>
+<script>
+document.querySelectorAll("button.copy").forEach(function (b) {
+  b.addEventListener("click", function () {
+    var t = document.getElementById(b.dataset.target);
+    if (!t || !navigator.clipboard) return;
+    navigator.clipboard.writeText(t.value || t.textContent).then(function () { b.textContent = "コピーしました"; });
+  });
+});
+</script>
+</body>
+</html>

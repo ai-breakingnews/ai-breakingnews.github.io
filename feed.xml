@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
+  <id>https://ai-breakingnews.github.io/</id>
+  <title>最新AIニュース（@ai_breakingnews_1）</title>
+  <subtitle>毎朝3分、最新AIを実務目線で</subtitle>
+  <link href="https://ai-breakingnews.github.io/"/>
+  <link rel="self" href="https://ai-breakingnews.github.io/feed.xml"/>
+  <updated>2026-12-19T21:04:36Z</updated>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-20:2026-12-20/01</id>
+    <title>ChatGPT音声がGPT-Live-1.2に。Plus以上はカメラや画面を見せて会話</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-20-01.html"/>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <summary>ChatGPTのPlus以上で、カメラや画面を見せながら話せる音声モデルに（順次）</summary>
+    <content type="html">&lt;p&gt;結論：ChatGPTのPlus以上で、カメラや画面を見せながら話せる音声モデルに（順次）&lt;/p&gt;&lt;ul&gt;&lt;li&gt;OpenAI「全二重ビデオに対応した GPT‑Live‑1.2 のご紹介」 &lt;a href="https://openai.com/ja-JP/index/introducing-gpt-live-1-2/"&gt;https://openai.com/ja-JP/index/introducing-gpt-live-1-2/&lt;/a&gt;&lt;/li&gt;&lt;li&gt;OpenAI Help Center「ChatGPT release notes」 &lt;a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes"&gt;https://help.openai.com/en/articles/6825453-chatgpt-release-notes&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-19:2026-12-19/03</id>
+    <title>アーカイブ＝ChatGPTの会話を一覧から隠すだけ（削除ではない）</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-19-03.html"/>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>ChatGPTのアーカイブは一覧から隠すだけ。消したい会話は削除を選ぶ</summary>
+    <content type="html">&lt;p&gt;結論：ChatGPTのアーカイブは一覧から隠すだけ。消したい会話は削除を選ぶ&lt;/p&gt;&lt;ul&gt;&lt;li&gt;OpenAI ヘルプセンター「ChatGPT でのチャットの削除とアーカイブ」 &lt;a href="https://help.openai.com/ja-jp/articles/8809935"&gt;https://help.openai.com/ja-jp/articles/8809935&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-19:2026-12-19/02</id>
+    <title>OutlookのCopilot Chatで、今週のメールから報告の下書き</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-19-02.html"/>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>週の報告メールは、OutlookのCopilot Chatに要約と下書きを頼む</summary>
+    <content type="html">&lt;p&gt;結論：週の報告メールは、OutlookのCopilot Chatに要約と下書きを頼む&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Microsoft サポート「Microsoft 365 アプリでの Copilot Chat のしくみ」 &lt;a href="https://support.microsoft.com/ja-jp/microsoft-365-copilot/how-copilot-chat-works-in-microsoft-365-apps"&gt;https://support.microsoft.com/ja-jp/microsoft-365-copilot/how-copilot-chat-works-in-microsoft-365-apps&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Microsoft サポート「Copilot Chat のしくみ (Microsoft Copilot ライセンスの有無)」 &lt;a href="https://support.microsoft.com/ja-jp/microsoft-365-copilot/how-copilot-chat-works-with-and-without-a-microsoft-365-copilot-license"&gt;https://support.microsoft.com/ja-jp/microsoft-365-copilot/how-copilot-chat-works-with-and-without-a-microsoft-365-copilot-license&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-19:2026-12-19/01</id>
+    <title>Claude、スマホ1台で対面の会話を翻訳（Pro・Max・Ultraのベータ）</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-19-01.html"/>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>ClaudeのPro・Max・Ultraで、1台のスマホを2人で使って訳せる（ベータ）</summary>
+    <content type="html">&lt;p&gt;結論：ClaudeのPro・Max・Ultraで、1台のスマホを2人で使って訳せる（ベータ）&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Anthropic ヘルプセンター「ライブ翻訳を使用する」 &lt;a href="https://support.claude.com/ja/articles/19080023"&gt;https://support.claude.com/ja/articles/19080023&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Claude 変更履歴「Claude が会話を音声で翻訳できるようになりました」 &lt;a href="https://claude.com/ja/changelog/claude-translates-face-to-face-conversations"&gt;https://claude.com/ja/changelog/claude-translates-face-to-face-conversations&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Anthropic ヘルプセンター「音声モードを使用する」 &lt;a href="https://support.claude.com/ja/articles/11101966"&gt;https://support.claude.com/ja/articles/11101966&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-18:2026-12-18/03</id>
+    <title>共有リンク＝ChatGPTの会話を、リンクを知る人に見せるURL</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-18-03.html"/>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>ChatGPTの共有リンク（個人アカウント）は、知っている人なら誰でも見られる</summary>
+    <content type="html">&lt;p&gt;結論：ChatGPTの共有リンク（個人アカウント）は、知っている人なら誰でも見られる&lt;/p&gt;&lt;ul&gt;&lt;li&gt;OpenAI ヘルプセンター「ChatGPT での会話とスケジュール済みタスクの共有」 &lt;a href="https://help.openai.com/ja-jp/articles/7925741"&gt;https://help.openai.com/ja-jp/articles/7925741&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-18:2026-12-18/02</id>
+    <title>Claude Sheetsで、年内の締め切りの管理表を作る</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-18-02.html"/>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>年内の締め切りは、Claudeに頼んでシートの管理表にしてもらう</summary>
+    <content type="html">&lt;p&gt;結論：年内の締め切りは、Claudeに頼んでシートの管理表にしてもらう&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Anthropic ヘルプセンター「Claude Sheetsを始める」 &lt;a href="https://support.claude.com/ja/articles/18324300"&gt;https://support.claude.com/ja/articles/18324300&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Claude 変更履歴「Claude Sheets の一般提供を開始しました」 &lt;a href="https://claude.com/ja/changelog/claude-sheets-is-generally-available"&gt;https://claude.com/ja/changelog/claude-sheets-is-generally-available&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-18:2026-12-18/01</id>
+    <title>Claude、複数のGoogleアカウントをつなげるように（ベータ）</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-18-01.html"/>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>ClaudeのFree・Pro・Maxで、複数のGmailやカレンダーを1つのチャットで使える（ベータ）</summary>
+    <content type="html">&lt;p&gt;結論：ClaudeのFree・Pro・Maxで、複数のGmailやカレンダーを1つのチャットで使える（ベータ）&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Claude 変更履歴「Connect multiple Google accounts」 &lt;a href="https://claude.com/ja/changelog/connect-multiple-google-accounts"&gt;https://claude.com/ja/changelog/connect-multiple-google-accounts&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Anthropic ヘルプセンター「Google Workspace コネクタを使用する」 &lt;a href="https://support.claude.com/ja/articles/10166901"&gt;https://support.claude.com/ja/articles/10166901&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-17:2026-12-17/03</id>
+    <title>順次提供＝新機能が、使える人に少しずつ届くこと</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-17-03.html"/>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <summary>順次提供は、新機能が少しずつ届くこと。出ないときは条件・更新・アカウントを確認</summary>
+    <content type="html">&lt;p&gt;結論：順次提供は、新機能が少しずつ届くこと。出ないときは条件・更新・アカウントを確認&lt;/p&gt;&lt;ul&gt;&lt;li&gt;OpenAI Help Center「Choosing a model in ChatGPT」 &lt;a href="https://help.openai.com/en/articles/20001354-choosing-a-model-in-chatgpt"&gt;https://help.openai.com/en/articles/20001354-choosing-a-model-in-chatgpt&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Gemini アプリ ヘルプ「Gemini Live のヘルプ」 &lt;a href="https://support.google.com/gemini/answer/15274899?hl=ja"&gt;https://support.google.com/gemini/answer/15274899?hl=ja&lt;/a&gt;&lt;/li&gt;&lt;li&gt;OpenAI Help Center「ChatGPT release notes」 &lt;a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes"&gt;https://help.openai.com/en/articles/6825453-chatgpt-release-notes&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-17:2026-12-17/02</id>
+    <title>ChatGPTで、実績メモから振り返りスライド案（Pro・Business）</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-17-02.html"/>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <summary>年末の振り返り資料は、ChatGPTの1つの会話でスライドのたたき台まで作る</summary>
+    <content type="html">&lt;p&gt;結論：年末の振り返り資料は、ChatGPTの1つの会話でスライドのたたき台まで作る&lt;/p&gt;&lt;ul&gt;&lt;li&gt;OpenAI Help Center「Bringing Chat and Work together in ChatGPT」 &lt;a href="https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt"&gt;https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt&lt;/a&gt;&lt;/li&gt;&lt;li&gt;OpenAI Help Center「Choosing a model in ChatGPT」 &lt;a href="https://help.openai.com/en/articles/20001354-choosing-a-model-in-chatgpt"&gt;https://help.openai.com/en/articles/20001354-choosing-a-model-in-chatgpt&lt;/a&gt;&lt;/li&gt;&lt;li&gt;OpenAI Help Center「ChatGPT release notes」 &lt;a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes"&gt;https://help.openai.com/en/articles/6825453-chatgpt-release-notes&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-17:2026-12-17/01</id>
+    <title>Mac版Gemini、操作の代行が日本でも順次無料に（英語で）</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-17-01.html"/>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <summary>Mac版Geminiの操作の代行が、日本でも英語で順次無料に。面倒な作業を任せられる</summary>
+    <content type="html">&lt;p&gt;結論：Mac版Geminiの操作の代行が、日本でも英語で順次無料に。面倒な作業を任せられる&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Google「Gemini アプリのリリースノート（2026.12.15）」 &lt;a href="https://gemini.google/jp/release-notes/?hl=ja"&gt;https://gemini.google/jp/release-notes/?hl=ja&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Google「Gemini Apps&amp;#x27; release updates &amp;amp; improvements」 &lt;a href="https://gemini.google/release-notes/"&gt;https://gemini.google/release-notes/&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Google 公式ブログ「Let Gemini tackle repetitive chores on your Mac」 &lt;a href="https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/"&gt;https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-16:2026-12-16/03</id>
+    <title>推論レベル＝ChatGPTが1つの依頼にかけられる時間を決める</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-16-03.html"/>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary>ChatGPTの推論レベルは、依頼にかけられる時間を決める。作業に合わせて選ぶ</summary>
+    <content type="html">&lt;p&gt;結論：ChatGPTの推論レベルは、依頼にかけられる時間を決める。作業に合わせて選ぶ&lt;/p&gt;&lt;ul&gt;&lt;li&gt;OpenAI Help Center「Choosing a model in ChatGPT」 &lt;a href="https://help.openai.com/en/articles/20001354-choosing-a-model-in-chatgpt"&gt;https://help.openai.com/en/articles/20001354-choosing-a-model-in-chatgpt&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-16:2026-12-16/02</id>
+    <title>Claudeのウィジェットで、訪問や電話の件数をホーム画面で数える</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-16-02.html"/>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary>営業の訪問や電話の件数は、Claudeのウィジェットでホーム画面から数える</summary>
+    <content type="html">&lt;p&gt;結論：営業の訪問や電話の件数は、Claudeのウィジェットでホーム画面から数える&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Anthropic ヘルプセンター「Claude for iOSでホーム画面ウィジェットを作成する」 &lt;a href="https://support.claude.com/ja/articles/18999074-make-your-own-home-screen-widgets-with-claude-for-ios"&gt;https://support.claude.com/ja/articles/18999074-make-your-own-home-screen-widgets-with-claude-for-ios&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Anthropic ヘルプセンター「Claude for Android でホーム画面ウィジェットを作成する」 &lt;a href="https://support.claude.com/ja/articles/18999073-make-your-own-home-screen-widgets-with-claude-for-android"&gt;https://support.claude.com/ja/articles/18999073-make-your-own-home-screen-widgets-with-claude-for-android&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Claude 変更履歴「Claude にホーム画面ウィジェットを依頼」 &lt;a href="https://claude.com/changelog/home-screen-widgets-from-claude"&gt;https://claude.com/changelog/home-screen-widgets-from-claude&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-16:2026-12-16/01</id>
+    <title>ChatGPT、ChatとWorkが1つの会話に。Plusなどに順次</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-16-01.html"/>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary>ChatGPTのPlusなどで順次、質問からスライド作りまで1つの会話でできるように</summary>
+    <content type="html">&lt;p&gt;結論：ChatGPTのPlusなどで順次、質問からスライド作りまで1つの会話でできるように&lt;/p&gt;&lt;ul&gt;&lt;li&gt;OpenAI Help Center「ChatGPT release notes」 &lt;a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes"&gt;https://help.openai.com/en/articles/6825453-chatgpt-release-notes&lt;/a&gt;&lt;/li&gt;&lt;li&gt;OpenAI Help Center「Bringing Chat and Work together in ChatGPT」 &lt;a href="https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt"&gt;https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-15:2026-12-15/03</id>
+    <title>使用制限＝ClaudeのProにもある、使える量の枠</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-15-03.html"/>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <summary>ClaudeのProにも、5時間の制限と週間の制限がある。大事な作業の前に確かめる</summary>
+    <content type="html">&lt;p&gt;結論：ClaudeのProにも、5時間の制限と週間の制限がある。大事な作業の前に確かめる&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Anthropic ヘルプセンター「Pro プランとは何ですか？」 &lt;a href="https://support.claude.com/ja/articles/8325606-what-is-the-pro-plan"&gt;https://support.claude.com/ja/articles/8325606-what-is-the-pro-plan&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Claude Help Center「What is the Pro plan?」 &lt;a href="https://support.claude.com/en/articles/8325606-what-is-the-pro-plan"&gt;https://support.claude.com/en/articles/8325606-what-is-the-pro-plan&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-15:2026-12-15/02</id>
+    <title>Geminiのタスクで、休み明けのやることリストを作る</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-15-02.html"/>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <summary>休み明けの朝、Geminiのタスクで頼むと、やることリストのたたき台を作れる</summary>
+    <content type="html">&lt;p&gt;結論：休み明けの朝、Geminiのタスクで頼むと、やることリストのたたき台を作れる&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Gemini アプリ ヘルプ「Gemini アプリでタスクとワークフローを管理する」 &lt;a href="https://support.google.com/gemini/answer/17094507?hl=ja"&gt;https://support.google.com/gemini/answer/17094507?hl=ja&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Google「Gemini アプリのリリース最新情報と改善点」 &lt;a href="https://gemini.google/release-notes/?hl=ja"&gt;https://gemini.google/release-notes/?hl=ja&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Gemini Apps Help「Manage your tasks and workflows in Gemini Apps」 &lt;a href="https://support.google.com/gemini/answer/17094507?hl=en"&gt;https://support.google.com/gemini/answer/17094507?hl=en&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-15:2026-12-15/01</id>
+    <title>Gemini Live、会話を終えたあとも頼んだ作業を続けるように</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-15-01.html"/>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <summary>Gemini Liveに声で頼んだ用事が、会話を終えたあとも進むようになる</summary>
+    <content type="html">&lt;p&gt;結論：Gemini Liveに声で頼んだ用事が、会話を終えたあとも進むようになる&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Google 公式ブログ「The biggest upgrade to Gemini Live yet」 &lt;a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"&gt;https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Google 公式ブログ「Meet the new Gemini agent, built to stay steps ahead」 &lt;a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"&gt;https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Google「Gemini Apps&amp;#x27; release updates &amp;amp; improvements」 &lt;a href="https://gemini.google/release-notes/"&gt;https://gemini.google/release-notes/&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-14:2026-12-14/03</id>
+    <title>一時チャット＝保存しなければ履歴に残らないChatGPTの会話</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-14-03.html"/>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <summary>一時チャットのままなら履歴に残らないが、安全のためのコピーが最長30日保持されることも</summary>
+    <content type="html">&lt;p&gt;結論：一時チャットのままなら履歴に残らないが、安全のためのコピーが最長30日保持されることも&lt;/p&gt;&lt;ul&gt;&lt;li&gt;OpenAI ヘルプ「ChatGPT の一時チャット」 &lt;a href="https://help.openai.com/ja-jp/articles/8914046"&gt;https://help.openai.com/ja-jp/articles/8914046&lt;/a&gt;&lt;/li&gt;&lt;li&gt;OpenAI Help Center「Temporary chat in ChatGPT」 &lt;a href="https://help.openai.com/en/articles/8914046"&gt;https://help.openai.com/en/articles/8914046&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-14:2026-12-14/02</id>
+    <title>Claude Designで、年末年始の休業案内のたたき台を作る</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-14-02.html"/>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <summary>Claudeに休業の期間を伝えてデザインを頼むと、休業案内のたたき台ができる</summary>
+    <content type="html">&lt;p&gt;結論：Claudeに休業の期間を伝えてデザインを頼むと、休業案内のたたき台ができる&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Anthropic ヘルプセンター「Claude Designを始める」 &lt;a href="https://support.claude.com/ja/articles/14604416-get-started-with-claude-design"&gt;https://support.claude.com/ja/articles/14604416-get-started-with-claude-design&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Claude 変更履歴「Claude Design が Claude に統合されました」 &lt;a href="https://claude.com/changelog/claude-design-has-moved-into-claude"&gt;https://claude.com/changelog/claude-design-has-moved-into-claude&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Claude Help Center「Get started with Claude Design」 &lt;a href="https://support.claude.com/en/articles/14604416-get-started-with-claude-design"&gt;https://support.claude.com/en/articles/14604416-get-started-with-claude-design&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-14:2026-12-14/01</id>
+    <title>ChatGPTのWorkで、2つの報告書の根拠の違いを比べる</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-14-01.html"/>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <summary>ChatGPTのWorkでGPT-6.3 Astraを選び、2つの報告書の根拠の違いを表に</summary>
+    <content type="html">&lt;p&gt;結論：ChatGPTのWorkでGPT-6.3 Astraを選び、2つの報告書の根拠の違いを表に&lt;/p&gt;&lt;ul&gt;&lt;li&gt;OpenAI Help Center「ChatGPT release notes」 &lt;a href="https://help.openai.com/en/articles/6825453"&gt;https://help.openai.com/en/articles/6825453&lt;/a&gt;&lt;/li&gt;&lt;li&gt;OpenAI Help Center「ChatGPT Work and Codex」 &lt;a href="https://help.openai.com/en/articles/20001275"&gt;https://help.openai.com/en/articles/20001275&lt;/a&gt;&lt;/li&gt;&lt;li&gt;OpenAI ヘルプ「ChatGPT ワークと Codex」 &lt;a href="https://help.openai.com/ja-jp/articles/20001275"&gt;https://help.openai.com/ja-jp/articles/20001275&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-13:2026-12-13/03</id>
+    <title>アプリの開発元＝ChatGPTの公式アプリを見分ける目印</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-13-03.html"/>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <summary>ChatGPTのアプリは、入れる前に開発元がOpenAIの案内通りか確かめる</summary>
+    <content type="html">&lt;p&gt;結論：ChatGPTのアプリは、入れる前に開発元がOpenAIの案内通りか確かめる&lt;/p&gt;&lt;ul&gt;&lt;li&gt;OpenAI ヘルプ「ChatGPT モバイルアプリの使い方（従来のデザイン）」 &lt;a href="https://help.openai.com/ja-jp/articles/8142208"&gt;https://help.openai.com/ja-jp/articles/8142208&lt;/a&gt;&lt;/li&gt;&lt;li&gt;ITmedia Mobile「悪意をもって開発された“不正アプリ”にご用心 スマホアプリのインストールやアップデート前に確認すべきこと」 &lt;a href="https://www.itmedia.co.jp/mobile/articles/2506/26/news127.html"&gt;https://www.itmedia.co.jp/mobile/articles/2506/26/news127.html&lt;/a&gt;&lt;/li&gt;&lt;li&gt;OpenAI Help Center「Using the ChatGPT mobile app (classic experience)」 &lt;a href="https://help.openai.com/en/articles/8142208"&gt;https://help.openai.com/en/articles/8142208&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-13:2026-12-13/02</id>
+    <title>Geminiで、年賀状のイラストを背景が透明な素材で作る</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-13-02.html"/>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <summary>年賀状に置くイラストは、Geminiに透明な背景で頼んで素材にする</summary>
+    <content type="html">&lt;p&gt;結論：年賀状に置くイラストは、Geminiに透明な背景で頼んで素材にする&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Gemini Apps Help「Generate &amp;amp; edit images with Gemini Apps」 &lt;a href="https://support.google.com/gemini/answer/14286560?hl=en"&gt;https://support.google.com/gemini/answer/14286560?hl=en&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Google「Introducing Nano Banana 3 and a fresh new image experience in Gemini」 &lt;a href="https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"&gt;https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Gemini アプリ ヘルプ「Gemini アプリで画像を生成、編集する」 &lt;a href="https://support.google.com/gemini/answer/14286560?hl=ja"&gt;https://support.google.com/gemini/answer/14286560?hl=ja&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+</feed>

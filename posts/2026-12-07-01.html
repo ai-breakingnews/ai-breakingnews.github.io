@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GeminiとGoogleカレンダーで、朝の段取りを下書き｜AI活用レシピ</title>
+<meta name="description" content="朝の段取りは、GeminiにGoogleカレンダーを見て下書きしてもらう">
+<link rel="canonical" href="https://ai-breakingnews.github.io/posts/2026-12-07-01.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="GeminiとGoogleカレンダーで、朝の段取りを下書き｜AI活用レシピ">
+<meta property="og:description" content="朝の段取りは、GeminiにGoogleカレンダーを見て下書きしてもらう">
+<meta property="og:url" content="https://ai-breakingnews.github.io/posts/2026-12-07-01.html">
+<meta property="og:image" content="https://ai-breakingnews.github.io/assets/icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "GeminiとGoogleカレンダーで、朝の段取りを下書き", "description": "朝の段取りは、GeminiにGoogleカレンダーを見て下書きしてもらう", "datePublished": "2026-12-07", "inLanguage": "ja", "author": {"@type": "Organization", "name": "最新AIニュース"}, "mainEntityOfPage": "https://ai-breakingnews.github.io/posts/2026-12-07-01.html"}</script>
+<style>
+:root { --ink: #1d1f2b; --sub: #5b5f73; --bg: #fbfaf6; --card: #ffffff; --line: #e7e4da; --accent: #FFD23F; }
+@media (prefers-color-scheme: dark) { :root { --ink: #f1f1f4; --sub: #b3b6c6; --bg: #14161f; --card: #1d2030; --line: #2c3045; } }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Hiragino Sans", "Noto Sans JP", system-ui, sans-serif; line-height: 1.8; }
+main { max-width: 680px; margin: 0 auto; padding: 20px 16px 48px; }
+.chip { display: inline-block; color: #fff; background: #0E9F57; font-weight: 700; font-size: .8rem; padding: 2px 10px; border-radius: 999px; }
+.tag { display: inline-block; background: #fff; border: 2px solid; font-weight: 700; font-size: .78rem; padding: 0 9px; border-radius: 999px; }
+.date { color: var(--sub); font-size: .85rem; }
+h1 { font-size: 1.35rem; margin: 8px 0 4px; }
+.lead { color: var(--sub); }
+h2 { font-size: 1.05rem; margin: 26px 0 6px; border-left: 6px solid #0E9F57; padding-left: 10px; }
+p { margin: 4px 0; }
+pre { white-space: pre-wrap; word-break: break-word; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px; }
+.btn, .copy { display: inline-block; margin: 8px 8px 0 0; font-weight: 700; text-decoration: none; padding: 10px 14px; border-radius: 12px; border: 2px solid var(--line); background: var(--card); color: var(--ink); cursor: pointer; font-size: .95rem; }
+ul { padding-left: 1.2em; } li a { color: var(--sub); word-break: break-all; }
+footer { color: var(--sub); font-size: .8rem; margin-top: 32px; }
+textarea { position: absolute; left: -9999px; }
+</style>
+</head>
+<body>
+<main>
+<p><span class="chip">AI活用レシピ</span> <span class="tag" style="color:#7048E8;border-color:#7048E8">主要AI</span> <span class="date">2026-12-07</span></p>
+<h1>GeminiとGoogleカレンダーで、朝の段取りを下書き</h1>
+<p class="lead">【AI活用レシピ｜主要AI】 Geminiで今日の予定から段取りを作るやり方
+朝のスケジュール確認、Googleカレンダーの予定から下書きしてもらいませんか？</p>
+<a class="btn" href="https://www.instagram.com/reel/DgnxzFnCWUW/" rel="noopener">Instagram で動画を見る</a>
+<h2>結論</h2>
+<p>朝の段取りは、GeminiにGoogleカレンダーを見て下書きしてもらう</p>
+<h2>こんな場面で</h2>
+<p>〈朝イチの今日の段取り〉</p>
+<p>これまで：カレンダーを見ながら、空き時間に作業を手で入れる</p>
+<p>これから：Geminiが予定を一覧にし、段取りの下書きを出す</p>
+<p>〈会議が多い日〉</p>
+<p>これまで：会議の合間にできる作業を、頭の中で探す</p>
+<p>これから：空き時間に入る作業の候補を出してもらう</p>
+<h2>使う機能</h2>
+<p>・Googleカレンダーとつなぐと、Geminiが予定を作成・検索・編集できる</p>
+<p>・@でGoogleカレンダーを選ぶと、未接続なら自動接続か許可を求められる</p>
+<p>・Googleによると、Googleカレンダーなどとの連携は日本語でも使える</p>
+<h2>やり方</h2>
+<p>1. Googleカレンダーと同じアカウントでGeminiに入る</p>
+<p>2. 履歴（アクティビティの保存）がオンか確かめる</p>
+<p>3. 【 】を埋め、@でGoogleカレンダーを選んで送る</p>
+<h2>コピーして使えるプロンプト（【 】を書き換えて使ってください）</h2>
+<pre id="prompt">Google カレンダーの今日の予定を、時間の早い順に一覧にしてください。
+そのうえで、予定の空き時間に次の作業を入れた、今日の段取りの下書きを表（時間｜やること｜メモ）で作ってください。
+
+今日やりたい作業：
+・【作業（かかりそうな時間）】
+・【作業（かかりそうな時間）】
+・【作業（かかりそうな時間）】
+
+守ること：
+・カレンダーに無い予定を足さない。予定の時間は変えない
+・入りきらない作業は、明日に回す候補として最後に書く
+・カレンダーへの追加や変更はしない（下書きだけ）</pre>
+<button type="button" class="copy" data-target="prompt">プロンプトをコピー</button>
+<h2>注意点</h2>
+<p>・Geminiは予定を読み違えることも。カレンダーで確かめてから使う</p>
+<p>・仕事用・学校用アカウントは、対象エディションで管理者の許可が必要</p>
+<p>・社外秘の予定の扱いは、会社のルールに従う</p>
+<h2>出典</h2>
+<ul><li><a href="https://support.google.com/gemini/answer/15305236?hl=ja" rel="noopener nofollow">Gemini アプリ ヘルプ（Google）「Gemini Apps でカレンダーの予定を作成、管理する」</a></li><li><a href="https://support.google.com/gemini/answer/15229592?hl=ja" rel="noopener nofollow">Gemini アプリ ヘルプ（Google）「Google Workspace アプリを Gemini Apps に接続する」</a></li><li><a href="https://support.google.com/gemini/answer/13695044?hl=ja" rel="noopener nofollow">Gemini アプリ ヘルプ（Google）「Gemini でアプリ連携を利用、管理する」</a></li><li><a href="https://support.google.com/gemini/table/17434654?hl=ja" rel="noopener nofollow">Gemini アプリ ヘルプ（Google）「Gemini アプリでアプリ連携の対応状況と要件を確認する」</a></li></ul>
+<button type="button" class="copy" data-target="note">note に貼る用の本文をコピー</button>
+<textarea id="note" readonly>【AI活用レシピ｜主要AI】
+Geminiで今日の予定から段取りを作るやり方
+朝のスケジュール確認、Googleカレンダーの予定から下書きしてもらいませんか？
+
+■ 結論
+朝の段取りは、GeminiにGoogleカレンダーを見て下書きしてもらう
+
+■ こんな場面で
+〈朝イチの今日の段取り〉
+これまで：カレンダーを見ながら、空き時間に作業を手で入れる
+これから：Geminiが予定を一覧にし、段取りの下書きを出す
+〈会議が多い日〉
+これまで：会議の合間にできる作業を、頭の中で探す
+これから：空き時間に入る作業の候補を出してもらう
+
+■ 使う機能
+・Googleカレンダーとつなぐと、Geminiが予定を作成・検索・編集できる
+・@でGoogleカレンダーを選ぶと、未接続なら自動接続か許可を求められる
+・Googleによると、Googleカレンダーなどとの連携は日本語でも使える
+
+■ やり方
+1. Googleカレンダーと同じアカウントでGeminiに入る
+2. 履歴（アクティビティの保存）がオンか確かめる
+3. 【 】を埋め、@でGoogleカレンダーを選んで送る
+
+■ コピーして使えるプロンプト（【 】を書き換えて使ってください）
+Google カレンダーの今日の予定を、時間の早い順に一覧にしてください。
+そのうえで、予定の空き時間に次の作業を入れた、今日の段取りの下書きを表（時間｜やること｜メモ）で作ってください。
+
+今日やりたい作業：
+・【作業（かかりそうな時間）】
+・【作業（かかりそうな時間）】
+・【作業（かかりそうな時間）】
+
+守ること：
+・カレンダーに無い予定を足さない。予定の時間は変えない
+・入りきらない作業は、明日に回す候補として最後に書く
+・カレンダーへの追加や変更はしない（下書きだけ）
+
+■ 注意点
+・Geminiは予定を読み違えることも。カレンダーで確かめてから使う
+・仕事用・学校用アカウントは、対象エディションで管理者の許可が必要
+・社外秘の予定の扱いは、会社のルールに従う
+
+■ 出典
+・Gemini アプリ ヘルプ（Google）「Gemini Apps でカレンダーの予定を作成、管理する」
+https://support.google.com/gemini/answer/15305236?hl=ja
+・Gemini アプリ ヘルプ（Google）「Google Workspace アプリを Gemini Apps に接続する」
+https://support.google.com/gemini/answer/15229592?hl=ja
+・Gemini アプリ ヘルプ（Google）「Gemini でアプリ連携を利用、管理する」
+https://support.google.com/gemini/answer/13695044?hl=ja
+
+■ 動画で見る（Instagram）
+https://www.instagram.com/reel/DgnxzFnCWUW/
+
+※AIを活用して作成し、出典を確認して公開しています。2026-12-07 時点の情報です。
+毎日の投稿は Instagram @ai_breakingnews_1 で配信しています。
+https://ai-breakingnews.github.io/posts/2026-12-07-01.html</textarea>
+<footer>
+<p>※この記事は AI を活用して作成し、出典を確認して公開しています。2026-12-07 時点の情報です。最新の状況は出典をご確認ください。</p>
+<p><a href="../">← 最新AIニュース のトップへ</a> ／ <a href="../privacy.html">プライバシーポリシー</a></p>
+</footer>
+</main>
+<script>
+document.querySelectorAll("button.copy").forEach(function (b) {
+  b.addEventListener("click", function () {
+    var t = document.getElementById(b.dataset.target);
+    if (!t || !navigator.clipboard) return;
+    navigator.clipboard.writeText(t.value || t.textContent).then(function () { b.textContent = "コピーしました"; });
+  });
+});
+</script>
+</body>
+</html>

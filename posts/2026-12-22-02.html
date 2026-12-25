@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Geminiに資料を添付して、年末の休み前の引き継ぎメモ｜AI活用レシピ</title>
+<meta name="description" content="進捗表やメモをGeminiに添付して、引き継ぎメモの下書きを頼む">
+<link rel="canonical" href="https://ai-breakingnews.github.io/posts/2026-12-22-02.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Geminiに資料を添付して、年末の休み前の引き継ぎメモ｜AI活用レシピ">
+<meta property="og:description" content="進捗表やメモをGeminiに添付して、引き継ぎメモの下書きを頼む">
+<meta property="og:url" content="https://ai-breakingnews.github.io/posts/2026-12-22-02.html">
+<meta property="og:image" content="https://ai-breakingnews.github.io/assets/icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Geminiに資料を添付して、年末の休み前の引き継ぎメモ", "description": "進捗表やメモをGeminiに添付して、引き継ぎメモの下書きを頼む", "datePublished": "2026-12-22", "inLanguage": "ja", "author": {"@type": "Organization", "name": "最新AIニュース"}, "mainEntityOfPage": "https://ai-breakingnews.github.io/posts/2026-12-22-02.html"}</script>
+<style>
+:root { --ink: #1d1f2b; --sub: #5b5f73; --bg: #fbfaf6; --card: #ffffff; --line: #e7e4da; --accent: #FFD23F; }
+@media (prefers-color-scheme: dark) { :root { --ink: #f1f1f4; --sub: #b3b6c6; --bg: #14161f; --card: #1d2030; --line: #2c3045; } }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Hiragino Sans", "Noto Sans JP", system-ui, sans-serif; line-height: 1.8; }
+main { max-width: 680px; margin: 0 auto; padding: 20px 16px 48px; }
+.chip { display: inline-block; color: #fff; background: #0E9F57; font-weight: 700; font-size: .8rem; padding: 2px 10px; border-radius: 999px; }
+.tag { display: inline-block; background: #fff; border: 2px solid; font-weight: 700; font-size: .78rem; padding: 0 9px; border-radius: 999px; }
+.date { color: var(--sub); font-size: .85rem; }
+h1 { font-size: 1.35rem; margin: 8px 0 4px; }
+.lead { color: var(--sub); }
+h2 { font-size: 1.05rem; margin: 26px 0 6px; border-left: 6px solid #0E9F57; padding-left: 10px; }
+p { margin: 4px 0; }
+pre { white-space: pre-wrap; word-break: break-word; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px; }
+.btn, .copy { display: inline-block; margin: 8px 8px 0 0; font-weight: 700; text-decoration: none; padding: 10px 14px; border-radius: 12px; border: 2px solid var(--line); background: var(--card); color: var(--ink); cursor: pointer; font-size: .95rem; }
+ul { padding-left: 1.2em; } li a { color: var(--sub); word-break: break-all; }
+footer { color: var(--sub); font-size: .8rem; margin-top: 32px; }
+textarea { position: absolute; left: -9999px; }
+</style>
+</head>
+<body>
+<main>
+<p><span class="chip">AI活用レシピ</span> <span class="tag" style="color:#7048E8;border-color:#7048E8">主要AI</span> <span class="date">2026-12-22</span></p>
+<h1>Geminiに資料を添付して、年末の休み前の引き継ぎメモ</h1>
+<p class="lead">【AI活用レシピ｜主要AI】 年末の休み前、引き継ぎメモをAIに下書きしてもらいませんか？
+進捗表やメモをGeminiに添付して、案件ごとの表に</p>
+<a class="btn" href="https://www.instagram.com/reel/DhO-swfBY3k/" rel="noopener">Instagram で動画を見る</a>
+<h2>結論</h2>
+<p>進捗表やメモをGeminiに添付して、引き継ぎメモの下書きを頼む</p>
+<h2>こんな場面で</h2>
+<p>〈年末の休み前〉</p>
+<p>これまで：案件ごとの状況を、一から書き出す</p>
+<p>これから：資料を添付して、表の形で下書き</p>
+<p>〈休み中の問い合わせ〉</p>
+<p>これまで：何を聞かれそうか、思いつくまま書き出す</p>
+<p>これから：来そうな質問と答え方の例も下書き</p>
+<h2>使う機能</h2>
+<p>・添付した文書・表・写真などから、回答や要約・分析</p>
+<p>・同じプロンプトに、ファイルを最大10個まで（状況により制限）</p>
+<p>・ログインすれば使える。Google AIプランで上限が上がる</p>
+<h2>やり方</h2>
+<p>1. パソコンでgemini.google.comを開きログイン</p>
+<p>2. プロンプトを入力し、ファイル追加→「ファイルをアップロード」</p>
+<p>3. 送信。下書きの期限や担当は自分で確かめて直す</p>
+<h2>コピーして使えるプロンプト（【 】を書き換えて使ってください）</h2>
+<pre id="prompt">あなたは引き継ぎメモを作るアシスタントです。
+添付した資料をもとに、年末年始の休み中に代わりの人が読む引き継ぎメモを作ってください。
+・案件ごとに「今の状況／次にやること／期限／確認する相手（役割だけ）」の表にする
+・期限が近い案件を先に並べる
+・資料に無いことは書かない。分からない点は「要確認」と書く
+・最後に、資料から考えられる、休み中に来そうな問い合わせと答え方の例を書く。資料で答えられないものは「要確認」とする
+資料: 【案件メモ・進捗表などを添付する（個人名・連絡先・社外秘は会社のルールに従って外す）】</pre>
+<button type="button" class="copy" data-target="prompt">プロンプトをコピー</button>
+<h2>注意点</h2>
+<p>・一度に最大10個。大きい資料は詳細が抜けることも。必要な所だけ添付</p>
+<p>・仕事用アカウントでドライブから添付するには、管理者の設定が必要</p>
+<p>・社外秘・個人情報は会社のルールに従う。名前や連絡先は役割に置き換え</p>
+<h2>出典</h2>
+<ul><li><a href="https://support.google.com/gemini/answer/14903178?hl=ja" rel="noopener nofollow">Gemini アプリ ヘルプ「Gemini アプリでファイルを添付して分析する」</a></li><li><a href="https://support.google.com/gemini/answer/14903178?hl=en" rel="noopener nofollow">Gemini Apps Help「Attach &amp; analyze files in Gemini Apps」</a></li></ul>
+<button type="button" class="copy" data-target="note">note に貼る用の本文をコピー</button>
+<textarea id="note" readonly>【AI活用レシピ｜主要AI】
+年末の休み前、引き継ぎメモをAIに下書きしてもらいませんか？
+進捗表やメモをGeminiに添付して、案件ごとの表に
+
+■ 結論
+進捗表やメモをGeminiに添付して、引き継ぎメモの下書きを頼む
+
+■ こんな場面で
+〈年末の休み前〉
+これまで：案件ごとの状況を、一から書き出す
+これから：資料を添付して、表の形で下書き
+〈休み中の問い合わせ〉
+これまで：何を聞かれそうか、思いつくまま書き出す
+これから：来そうな質問と答え方の例も下書き
+
+■ 使う機能
+・添付した文書・表・写真などから、回答や要約・分析
+・同じプロンプトに、ファイルを最大10個まで（状況により制限）
+・ログインすれば使える。Google AIプランで上限が上がる
+
+■ やり方
+1. パソコンでgemini.google.comを開きログイン
+2. プロンプトを入力し、ファイル追加→「ファイルをアップロード」
+3. 送信。下書きの期限や担当は自分で確かめて直す
+
+■ コピーして使えるプロンプト（【 】を書き換えて使ってください）
+あなたは引き継ぎメモを作るアシスタントです。
+添付した資料をもとに、年末年始の休み中に代わりの人が読む引き継ぎメモを作ってください。
+・案件ごとに「今の状況／次にやること／期限／確認する相手（役割だけ）」の表にする
+・期限が近い案件を先に並べる
+・資料に無いことは書かない。分からない点は「要確認」と書く
+・最後に、資料から考えられる、休み中に来そうな問い合わせと答え方の例を書く。資料で答えられないものは「要確認」とする
+資料: 【案件メモ・進捗表などを添付する（個人名・連絡先・社外秘は会社のルールに従って外す）】
+
+■ 注意点
+・一度に最大10個。大きい資料は詳細が抜けることも。必要な所だけ添付
+・仕事用アカウントでドライブから添付するには、管理者の設定が必要
+・社外秘・個人情報は会社のルールに従う。名前や連絡先は役割に置き換え
+
+■ 出典
+・Gemini アプリ ヘルプ「Gemini アプリでファイルを添付して分析する」
+https://support.google.com/gemini/answer/14903178?hl=ja
+・Gemini Apps Help「Attach &amp; analyze files in Gemini Apps」
+https://support.google.com/gemini/answer/14903178?hl=en
+
+■ 動画で見る（Instagram）
+https://www.instagram.com/reel/DhO-swfBY3k/
+
+※AIを活用して作成し、出典を確認して公開しています。2026-12-22 時点の情報です。
+毎日の投稿は Instagram @ai_breakingnews_1 で配信しています。
+https://ai-breakingnews.github.io/posts/2026-12-22-02.html</textarea>
+<footer>
+<p>※この記事は AI を活用して作成し、出典を確認して公開しています。2026-12-22 時点の情報です。最新の状況は出典をご確認ください。</p>
+<p><a href="../">← 最新AIニュース のトップへ</a> ／ <a href="../privacy.html">プライバシーポリシー</a></p>
+</footer>
+</main>
+<script>
+document.querySelectorAll("button.copy").forEach(function (b) {
+  b.addEventListener("click", function () {
+    var t = document.getElementById(b.dataset.target);
+    if (!t || !navigator.clipboard) return;
+    navigator.clipboard.writeText(t.value || t.textContent).then(function () { b.textContent = "コピーしました"; });
+  });
+});
+</script>
+</body>
+</html>

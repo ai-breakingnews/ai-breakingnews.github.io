@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claudeの無料版で、今日やることのメモから段取りの表｜AI活用レシピ</title>
+<meta name="description" content="今日やることのメモをClaudeの無料版に貼る。時間帯ごとの段取りを表で下書き">
+<link rel="canonical" href="https://ai-breakingnews.github.io/posts/2026-12-24-01.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Claudeの無料版で、今日やることのメモから段取りの表｜AI活用レシピ">
+<meta property="og:description" content="今日やることのメモをClaudeの無料版に貼る。時間帯ごとの段取りを表で下書き">
+<meta property="og:url" content="https://ai-breakingnews.github.io/posts/2026-12-24-01.html">
+<meta property="og:image" content="https://ai-breakingnews.github.io/assets/icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Claudeの無料版で、今日やることのメモから段取りの表", "description": "今日やることのメモをClaudeの無料版に貼る。時間帯ごとの段取りを表で下書き", "datePublished": "2026-12-24", "inLanguage": "ja", "author": {"@type": "Organization", "name": "最新AIニュース"}, "mainEntityOfPage": "https://ai-breakingnews.github.io/posts/2026-12-24-01.html"}</script>
+<style>
+:root { --ink: #1d1f2b; --sub: #5b5f73; --bg: #fbfaf6; --card: #ffffff; --line: #e7e4da; --accent: #FFD23F; }
+@media (prefers-color-scheme: dark) { :root { --ink: #f1f1f4; --sub: #b3b6c6; --bg: #14161f; --card: #1d2030; --line: #2c3045; } }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Hiragino Sans", "Noto Sans JP", system-ui, sans-serif; line-height: 1.8; }
+main { max-width: 680px; margin: 0 auto; padding: 20px 16px 48px; }
+.chip { display: inline-block; color: #fff; background: #0E9F57; font-weight: 700; font-size: .8rem; padding: 2px 10px; border-radius: 999px; }
+.tag { display: inline-block; background: #fff; border: 2px solid; font-weight: 700; font-size: .78rem; padding: 0 9px; border-radius: 999px; }
+.date { color: var(--sub); font-size: .85rem; }
+h1 { font-size: 1.35rem; margin: 8px 0 4px; }
+.lead { color: var(--sub); }
+h2 { font-size: 1.05rem; margin: 26px 0 6px; border-left: 6px solid #0E9F57; padding-left: 10px; }
+p { margin: 4px 0; }
+pre { white-space: pre-wrap; word-break: break-word; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px; }
+.btn, .copy { display: inline-block; margin: 8px 8px 0 0; font-weight: 700; text-decoration: none; padding: 10px 14px; border-radius: 12px; border: 2px solid var(--line); background: var(--card); color: var(--ink); cursor: pointer; font-size: .95rem; }
+ul { padding-left: 1.2em; } li a { color: var(--sub); word-break: break-all; }
+footer { color: var(--sub); font-size: .8rem; margin-top: 32px; }
+textarea { position: absolute; left: -9999px; }
+</style>
+</head>
+<body>
+<main>
+<p><span class="chip">AI活用レシピ</span> <span class="tag" style="color:#7048E8;border-color:#7048E8">主要AI</span> <span class="date">2026-12-24</span></p>
+<h1>Claudeの無料版で、今日やることのメモから段取りの表</h1>
+<p class="lead">【AI活用レシピ｜主要AI】 Claudeの無料版で、今日の段取りを表にするやり方
+今日やることのメモを貼って、時間帯ごとの表と、今日終える三つを下書き</p>
+<a class="btn" href="https://www.instagram.com/reel/DhTjeb0ofv4/" rel="noopener">Instagram で動画を見る</a>
+<h2>結論</h2>
+<p>今日やることのメモをClaudeの無料版に貼る。時間帯ごとの段取りを表で下書き</p>
+<h2>こんな場面で</h2>
+<p>〈年内最後の週の朝〉</p>
+<p>これまで：メモを見ながら、頭の中で順番を考える</p>
+<p>これから：メモを貼って、時間帯ごとの表に</p>
+<p>〈予定が詰まった日〉</p>
+<p>これまで：どれから手をつけるか迷い、手が止まる</p>
+<p>これから：今日終える仕事を三つと理由を出してもらう</p>
+<h2>使う機能</h2>
+<p>・12/21から、無料版のClaudeアプリの標準はSonnet 5.6</p>
+<p>・Sonnet 5.6は、レポートの下書きなど日常の業務向け</p>
+<p>・日常の会話の答えがSonnet 5.5より読みやすいと、早期テスターの評価</p>
+<h2>やり方</h2>
+<p>1. Claudeのアプリかclaude.aiを開く（無料版でよい）</p>
+<p>2. プロンプトを貼り、【 】に今日のメモを入れる</p>
+<p>3. 表の時間と順番を確かめ、自分で直して使う</p>
+<h2>コピーして使えるプロンプト（【 】を書き換えて使ってください）</h2>
+<pre id="prompt">あなたは、仕事の段取りを手伝うアシスタントです。
+下のメモは、今日やることと予定です。これをもとに、今日の段取りを表にしてください。
+・列は「時間帯／やること／先にやる理由」
+・会議など時間が決まっている予定は、その時間のまま置く
+・メモに無い仕事は足さない。かかる時間が分からないものは「要確認」と書く
+・最後に、今日どうしても終える仕事を三つ選び、理由を一言ずつ
+メモ: 【今日やること・予定・締め切りを貼る（名前や社外秘は伏せる）】</pre>
+<button type="button" class="copy" data-target="prompt">プロンプトをコピー</button>
+<h2>注意点</h2>
+<p>・表は下書き。時間・順番・締め切りは自分で確かめる</p>
+<p>・名前・取引先・社外秘は伏せて貼る（会社のルールに従う）</p>
+<p>・Enterpriseは12/21時点で初期設定オフ。オーナーがオンにできる</p>
+<h2>出典</h2>
+<ul><li><a href="https://claude.com/ja/changelog/claude-opus-5-6-and-sonnet-5-6" rel="noopener nofollow">Claude「Claude Opus 5.6 と Claude Sonnet 5.6（変更ログ）」</a></li><li><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" rel="noopener nofollow">Anthropic「Introducing Claude Opus 5.6 and Claude Sonnet 5.6」</a></li></ul>
+<button type="button" class="copy" data-target="note">note に貼る用の本文をコピー</button>
+<textarea id="note" readonly>【AI活用レシピ｜主要AI】
+Claudeの無料版で、今日の段取りを表にするやり方
+今日やることのメモを貼って、時間帯ごとの表と、今日終える三つを下書き
+
+■ 結論
+今日やることのメモをClaudeの無料版に貼る。時間帯ごとの段取りを表で下書き
+
+■ こんな場面で
+〈年内最後の週の朝〉
+これまで：メモを見ながら、頭の中で順番を考える
+これから：メモを貼って、時間帯ごとの表に
+〈予定が詰まった日〉
+これまで：どれから手をつけるか迷い、手が止まる
+これから：今日終える仕事を三つと理由を出してもらう
+
+■ 使う機能
+・12/21から、無料版のClaudeアプリの標準はSonnet 5.6
+・Sonnet 5.6は、レポートの下書きなど日常の業務向け
+・日常の会話の答えがSonnet 5.5より読みやすいと、早期テスターの評価
+
+■ やり方
+1. Claudeのアプリかclaude.aiを開く（無料版でよい）
+2. プロンプトを貼り、【 】に今日のメモを入れる
+3. 表の時間と順番を確かめ、自分で直して使う
+
+■ コピーして使えるプロンプト（【 】を書き換えて使ってください）
+あなたは、仕事の段取りを手伝うアシスタントです。
+下のメモは、今日やることと予定です。これをもとに、今日の段取りを表にしてください。
+・列は「時間帯／やること／先にやる理由」
+・会議など時間が決まっている予定は、その時間のまま置く
+・メモに無い仕事は足さない。かかる時間が分からないものは「要確認」と書く
+・最後に、今日どうしても終える仕事を三つ選び、理由を一言ずつ
+メモ: 【今日やること・予定・締め切りを貼る（名前や社外秘は伏せる）】
+
+■ 注意点
+・表は下書き。時間・順番・締め切りは自分で確かめる
+・名前・取引先・社外秘は伏せて貼る（会社のルールに従う）
+・Enterpriseは12/21時点で初期設定オフ。オーナーがオンにできる
+
+■ 出典
+・Claude「Claude Opus 5.6 と Claude Sonnet 5.6（変更ログ）」
+https://claude.com/ja/changelog/claude-opus-5-6-and-sonnet-5-6
+・Anthropic「Introducing Claude Opus 5.6 and Claude Sonnet 5.6」
+https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+
+■ 動画で見る（Instagram）
+https://www.instagram.com/reel/DhTjeb0ofv4/
+
+※AIを活用して作成し、出典を確認して公開しています。2026-12-24 時点の情報です。
+毎日の投稿は Instagram @ai_breakingnews_1 で配信しています。
+https://ai-breakingnews.github.io/posts/2026-12-24-01.html</textarea>
+<footer>
+<p>※この記事は AI を活用して作成し、出典を確認して公開しています。2026-12-24 時点の情報です。最新の状況は出典をご確認ください。</p>
+<p><a href="../">← 最新AIニュース のトップへ</a> ／ <a href="../privacy.html">プライバシーポリシー</a></p>
+</footer>
+</main>
+<script>
+document.querySelectorAll("button.copy").forEach(function (b) {
+  b.addEventListener("click", function () {
+    var t = document.getElementById(b.dataset.target);
+    if (!t || !navigator.clipboard) return;
+    navigator.clipboard.writeText(t.value || t.textContent).then(function () { b.textContent = "コピーしました"; });
+  });
+});
+</script>
+</body>
+</html>

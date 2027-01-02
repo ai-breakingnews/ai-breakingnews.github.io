@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Sheetsで、年内の締め切りの管理表を作る｜AI活用レシピ</title>
+<meta name="description" content="年内の締め切りは、Claudeに頼んでシートの管理表にしてもらう">
+<link rel="canonical" href="https://ai-breakingnews.github.io/posts/2026-12-18-02.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Claude Sheetsで、年内の締め切りの管理表を作る｜AI活用レシピ">
+<meta property="og:description" content="年内の締め切りは、Claudeに頼んでシートの管理表にしてもらう">
+<meta property="og:url" content="https://ai-breakingnews.github.io/posts/2026-12-18-02.html">
+<meta property="og:image" content="https://ai-breakingnews.github.io/assets/icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Claude Sheetsで、年内の締め切りの管理表を作る", "description": "年内の締め切りは、Claudeに頼んでシートの管理表にしてもらう", "datePublished": "2026-12-18", "inLanguage": "ja", "author": {"@type": "Organization", "name": "最新AIニュース"}, "mainEntityOfPage": "https://ai-breakingnews.github.io/posts/2026-12-18-02.html"}</script>
+<style>
+:root { --ink: #1d1f2b; --sub: #5b5f73; --bg: #fbfaf6; --card: #ffffff; --line: #e7e4da; --accent: #FFD23F; }
+@media (prefers-color-scheme: dark) { :root { --ink: #f1f1f4; --sub: #b3b6c6; --bg: #14161f; --card: #1d2030; --line: #2c3045; } }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Hiragino Sans", "Noto Sans JP", system-ui, sans-serif; line-height: 1.8; }
+main { max-width: 680px; margin: 0 auto; padding: 20px 16px 48px; }
+.chip { display: inline-block; color: #fff; background: #0E9F57; font-weight: 700; font-size: .8rem; padding: 2px 10px; border-radius: 999px; }
+.tag { display: inline-block; background: #fff; border: 2px solid; font-weight: 700; font-size: .78rem; padding: 0 9px; border-radius: 999px; }
+.date { color: var(--sub); font-size: .85rem; }
+h1 { font-size: 1.35rem; margin: 8px 0 4px; }
+.lead { color: var(--sub); }
+h2 { font-size: 1.05rem; margin: 26px 0 6px; border-left: 6px solid #0E9F57; padding-left: 10px; }
+p { margin: 4px 0; }
+pre { white-space: pre-wrap; word-break: break-word; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px; }
+.btn, .copy { display: inline-block; margin: 8px 8px 0 0; font-weight: 700; text-decoration: none; padding: 10px 14px; border-radius: 12px; border: 2px solid var(--line); background: var(--card); color: var(--ink); cursor: pointer; font-size: .95rem; }
+ul { padding-left: 1.2em; } li a { color: var(--sub); word-break: break-all; }
+footer { color: var(--sub); font-size: .8rem; margin-top: 32px; }
+textarea { position: absolute; left: -9999px; }
+</style>
+</head>
+<body>
+<main>
+<p><span class="chip">AI活用レシピ</span> <span class="tag" style="color:#7048E8;border-color:#7048E8">主要AI</span> <span class="date">2026-12-18</span></p>
+<h1>Claude Sheetsで、年内の締め切りの管理表を作る</h1>
+<p class="lead">【AI活用レシピ｜主要AI】 Claudeで締め切りの管理表を作るやり方
+やることのメモを貼って頼むと、担当・締め切り・状況の表に。Claude Sheetsは無料も含め順次提供中</p>
+<a class="btn" href="https://www.instagram.com/reel/DhEr11Wonpo/" rel="noopener">Instagram で動画を見る</a>
+<h2>結論</h2>
+<p>年内の締め切りは、Claudeに頼んでシートの管理表にしてもらう</p>
+<h2>こんな場面で</h2>
+<p>〈年内の締め切り管理〉</p>
+<p>これまで：メモやメールの締め切りを、表に一から打ち込む</p>
+<p>これから：メモを貼って頼むと、締め切りの表ができる</p>
+<p>〈期限切れの確認〉</p>
+<p>これまで：表を上から見て、過ぎた締め切りを探す</p>
+<p>これから：「期限切れをハイライトして」と頼む</p>
+<h2>使う機能</h2>
+<p>・チャットで頼むと、Claudeと一緒に編集できるシートを作る</p>
+<p>・「期限切れをハイライト」のような直しもチャットで頼める</p>
+<p>・無料を含む全プランで順次。ウェブ・デスクトップ・スマホ</p>
+<h2>やり方</h2>
+<p>1. Claudeのチャットに、プロンプトを貼る</p>
+<p>2. 【 】にやることのメモを入れて送る</p>
+<p>3. 出来た表の日付や担当を、自分で確かめる</p>
+<h2>コピーして使えるプロンプト（【 】を書き換えて使ってください）</h2>
+<pre id="prompt">あなたは仕事の段取りを手伝うアシスタントです。
+次のメモから、年内に終わらせる仕事の管理表をシートで作ってください。
+・列: 仕事の内容／担当／締め切り／状況／メモ
+・状況は「未着手・作業中・完了」から選べるようにする
+・締め切りが近い順に並べる
+・締め切りを過ぎて完了していない行に、色を付ける
+・メモに無い担当や日付は推測で埋めず、空欄にして最後に質問する
+メモ:
+【ここに、やることのメモやメールの要点を貼る】</pre>
+<button type="button" class="copy" data-target="prompt">プロンプトをコピー</button>
+<h2>注意点</h2>
+<p>・無料を含む全プランで順次。まだ表示されないことも。使用制限に数える</p>
+<p>・会社のプランは管理者しだい（Enterpriseの多くは1/6から初期設定でオン）</p>
+<p>・社外秘や個人情報は入れない。会社のルールに従う</p>
+<h2>出典</h2>
+<ul><li><a href="https://support.claude.com/ja/articles/18324300" rel="noopener nofollow">Anthropic ヘルプセンター「Claude Sheetsを始める」</a></li><li><a href="https://claude.com/ja/changelog/claude-sheets-is-generally-available" rel="noopener nofollow">Claude 変更履歴「Claude Sheets の一般提供を開始しました」</a></li></ul>
+<button type="button" class="copy" data-target="note">note に貼る用の本文をコピー</button>
+<textarea id="note" readonly>【AI活用レシピ｜主要AI】
+Claudeで締め切りの管理表を作るやり方
+やることのメモを貼って頼むと、担当・締め切り・状況の表に。Claude Sheetsは無料も含め順次提供中
+
+■ 結論
+年内の締め切りは、Claudeに頼んでシートの管理表にしてもらう
+
+■ こんな場面で
+〈年内の締め切り管理〉
+これまで：メモやメールの締め切りを、表に一から打ち込む
+これから：メモを貼って頼むと、締め切りの表ができる
+〈期限切れの確認〉
+これまで：表を上から見て、過ぎた締め切りを探す
+これから：「期限切れをハイライトして」と頼む
+
+■ 使う機能
+・チャットで頼むと、Claudeと一緒に編集できるシートを作る
+・「期限切れをハイライト」のような直しもチャットで頼める
+・無料を含む全プランで順次。ウェブ・デスクトップ・スマホ
+
+■ やり方
+1. Claudeのチャットに、プロンプトを貼る
+2. 【 】にやることのメモを入れて送る
+3. 出来た表の日付や担当を、自分で確かめる
+
+■ コピーして使えるプロンプト（【 】を書き換えて使ってください）
+あなたは仕事の段取りを手伝うアシスタントです。
+次のメモから、年内に終わらせる仕事の管理表をシートで作ってください。
+・列: 仕事の内容／担当／締め切り／状況／メモ
+・状況は「未着手・作業中・完了」から選べるようにする
+・締め切りが近い順に並べる
+・締め切りを過ぎて完了していない行に、色を付ける
+・メモに無い担当や日付は推測で埋めず、空欄にして最後に質問する
+メモ:
+【ここに、やることのメモやメールの要点を貼る】
+
+■ 注意点
+・無料を含む全プランで順次。まだ表示されないことも。使用制限に数える
+・会社のプランは管理者しだい（Enterpriseの多くは1/6から初期設定でオン）
+・社外秘や個人情報は入れない。会社のルールに従う
+
+■ 出典
+・Anthropic ヘルプセンター「Claude Sheetsを始める」
+https://support.claude.com/ja/articles/18324300
+・Claude 変更履歴「Claude Sheets の一般提供を開始しました」
+https://claude.com/ja/changelog/claude-sheets-is-generally-available
+
+■ 動画で見る（Instagram）
+https://www.instagram.com/reel/DhEr11Wonpo/
+
+※AIを活用して作成し、出典を確認して公開しています。2026-12-18 時点の情報です。
+毎日の投稿は Instagram @ai_breakingnews_1 で配信しています。
+https://ai-breakingnews.github.io/posts/2026-12-18-02.html</textarea>
+<footer>
+<p>※この記事は AI を活用して作成し、出典を確認して公開しています。2026-12-18 時点の情報です。最新の状況は出典をご確認ください。</p>
+<p><a href="../">← 最新AIニュース のトップへ</a> ／ <a href="../privacy.html">プライバシーポリシー</a></p>
+</footer>
+</main>
+<script>
+document.querySelectorAll("button.copy").forEach(function (b) {
+  b.addEventListener("click", function () {
+    var t = document.getElementById(b.dataset.target);
+    if (!t || !navigator.clipboard) return;
+    navigator.clipboard.writeText(t.value || t.textContent).then(function () { b.textContent = "コピーしました"; });
+  });
+});
+</script>
+</body>
+</html>

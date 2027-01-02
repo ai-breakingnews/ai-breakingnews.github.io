@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
+  <id>https://ai-breakingnews.github.io/</id>
+  <title>最新AIニュース（@ai_breakingnews_1）</title>
+  <subtitle>毎朝3分、最新AIを実務目線で</subtitle>
+  <link href="https://ai-breakingnews.github.io/"/>
+  <link rel="self" href="https://ai-breakingnews.github.io/feed.xml"/>
+  <updated>2027-01-02T08:00:55Z</updated>
+  <entry>
+    <id>tag:ai_breakingnews_1,2027-01-02:2027-01-02/03</id>
+    <title>OpenAIのステータスページ＝ChatGPTの障害の報告を確かめるページ</title>
+    <link href="https://ai-breakingnews.github.io/posts/2027-01-02-03.html"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>ChatGPTが動かない時は、ステータスページで障害の報告が無いかも確かめる</summary>
+    <content type="html">&lt;p&gt;結論：ChatGPTが動かない時は、ステータスページで障害の報告が無いかも確かめる&lt;/p&gt;&lt;ul&gt;&lt;li&gt;OpenAI ヘルプ「ChatGPT のエラーメッセージと対処方法」 &lt;a href="https://help.openai.com/ja-jp/articles/7996703-troubleshooting-chatgpt-error-messages"&gt;https://help.openai.com/ja-jp/articles/7996703-troubleshooting-chatgpt-error-messages&lt;/a&gt;&lt;/li&gt;&lt;li&gt;OpenAI ヘルプ「ChatGPT モバイルアプリのトラブルシューティング」 &lt;a href="https://help.openai.com/ja-jp/articles/7910461-troubleshooting-the-chatgpt-mobile-app"&gt;https://help.openai.com/ja-jp/articles/7910461-troubleshooting-the-chatgpt-mobile-app&lt;/a&gt;&lt;/li&gt;&lt;li&gt;OpenAI Help Center「Troubleshooting ChatGPT error messages」 &lt;a href="https://help.openai.com/en/articles/7996703-troubleshooting-chatgpt-error-messages"&gt;https://help.openai.com/en/articles/7996703-troubleshooting-chatgpt-error-messages&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2027-01-02:2027-01-02/02</id>
+    <title>ChatGPTに売上の表を渡して、月ごとの集計とグラフを頼む</title>
+    <link href="https://ai-breakingnews.github.io/posts/2027-01-02-02.html"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>去年の売上の表は、ChatGPTに渡して、月ごとの集計とグラフを頼む</summary>
+    <content type="html">&lt;p&gt;結論：去年の売上の表は、ChatGPTに渡して、月ごとの集計とグラフを頼む&lt;/p&gt;&lt;ul&gt;&lt;li&gt;OpenAI ヘルプ「ChatGPT によるデータ分析」 &lt;a href="https://help.openai.com/ja-jp/articles/8437071-data-analysis-with-chatgpt"&gt;https://help.openai.com/ja-jp/articles/8437071-data-analysis-with-chatgpt&lt;/a&gt;&lt;/li&gt;&lt;li&gt;OpenAI Help Center「Data analysis with ChatGPT」 &lt;a href="https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt"&gt;https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt&lt;/a&gt;&lt;/li&gt;&lt;li&gt;OpenAI ヘルプ「ChatGPT へのファイル、音声、動画のアップロード」 &lt;a href="https://help.openai.com/ja-jp/articles/8555545"&gt;https://help.openai.com/ja-jp/articles/8555545&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2027-01-02:2027-01-02/01</id>
+    <title>EdgeのCopilotで、読んでいるページの分からない言葉を聞く</title>
+    <link href="https://ai-breakingnews.github.io/posts/2027-01-02-01.html"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>読んでいるページの分からない言葉は、EdgeのCopilotにその場で聞く</summary>
+    <content type="html">&lt;p&gt;結論：読んでいるページの分からない言葉は、EdgeのCopilotにその場で聞く&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Microsoft サポート「Microsoft Edge で Copilot を使ってみる」 &lt;a href="https://support.microsoft.com/ja-jp/edge/copilot/getting-started-with-copilot-in-microsoft-edge"&gt;https://support.microsoft.com/ja-jp/edge/copilot/getting-started-with-copilot-in-microsoft-edge&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Microsoft Support「Getting started with Copilot in Microsoft Edge」 &lt;a href="https://support.microsoft.com/en-us/edge/copilot/getting-started-with-copilot-in-microsoft-edge"&gt;https://support.microsoft.com/en-us/edge/copilot/getting-started-with-copilot-in-microsoft-edge&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2027-01-01:2027-01-01/03</id>
+    <title>ファクトチェック＝情報が本当かどうかを確かめること</title>
+    <link href="https://ai-breakingnews.github.io/posts/2027-01-01-03.html"/>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>ファクトチェックは、情報が本当かどうかを確かめること。送る前の一手間</summary>
+    <content type="html">&lt;p&gt;結論：ファクトチェックは、情報が本当かどうかを確かめること。送る前の一手間&lt;/p&gt;&lt;ul&gt;&lt;li&gt;総務省「令和5年版 情報通信白書「ファクトチェックの推進」」 &lt;a href="https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r05/html/nd123400.html"&gt;https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r05/html/nd123400.html&lt;/a&gt;&lt;/li&gt;&lt;li&gt;総務省「【特集】フェイクニュース（安心・安全なインターネット利用ガイド）」 &lt;a href="https://www.soumu.go.jp/use_the_internet_wisely/special/fakenews/"&gt;https://www.soumu.go.jp/use_the_internet_wisely/special/fakenews/&lt;/a&gt;&lt;/li&gt;&lt;li&gt;OpenAI ヘルプ「ChatGPT は真実を伝えますか？」 &lt;a href="https://help.openai.com/ja-jp/articles/8313428-does-chatgpt-tell-the-truth"&gt;https://help.openai.com/ja-jp/articles/8313428-does-chatgpt-tell-the-truth&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2027-01-01:2027-01-01/02</id>
+    <title>ClaudeにPDFを添付して、会議の前に要点と質問の案を出してもらう</title>
+    <link href="https://ai-breakingnews.github.io/posts/2027-01-01-02.html"/>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>会議の資料は、ClaudeにPDFを添付して、要点と質問の案を出してもらう</summary>
+    <content type="html">&lt;p&gt;結論：会議の資料は、ClaudeにPDFを添付して、要点と質問の案を出してもらう&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Anthropic ヘルプセンター「Claudeにファイルをアップロード」 &lt;a href="https://support.claude.com/ja/articles/8241126"&gt;https://support.claude.com/ja/articles/8241126&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Claude Help Center「Upload files to Claude」 &lt;a href="https://support.claude.com/en/articles/8241126-what-kinds-of-documents-can-i-upload-to-claude-ai"&gt;https://support.claude.com/en/articles/8241126-what-kinds-of-documents-can-i-upload-to-claude-ai&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2027-01-01:2027-01-01/01</id>
+    <title>ChatGPTのタスクで、毎日夜にふり返りの質問を届けてもらう</title>
+    <link href="https://ai-breakingnews.github.io/posts/2027-01-01-01.html"/>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>一日のふり返りは、ChatGPTのタスクで、毎日夜に質問を届けてもらう</summary>
+    <content type="html">&lt;p&gt;結論：一日のふり返りは、ChatGPTのタスクで、毎日夜に質問を届けてもらう&lt;/p&gt;&lt;ul&gt;&lt;li&gt;OpenAI ヘルプ「ChatGPT のスケジュール済みタスク」 &lt;a href="https://help.openai.com/ja-jp/articles/10291617-tasks-in-chatgpt"&gt;https://help.openai.com/ja-jp/articles/10291617-tasks-in-chatgpt&lt;/a&gt;&lt;/li&gt;&lt;li&gt;OpenAI Help Center「Scheduled tasks in ChatGPT」 &lt;a href="https://help.openai.com/en/articles/10291617-tasks-in-chatgpt"&gt;https://help.openai.com/en/articles/10291617-tasks-in-chatgpt&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-31:2026-12-31/03</id>
+    <title>バイアス＝AIの答えに出ることがある、かたよりや決めつけ</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-31-03.html"/>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <summary>AIの答えにも、かたよりや決めつけが出ることがある。これがバイアス</summary>
+    <content type="html">&lt;p&gt;結論：AIの答えにも、かたよりや決めつけが出ることがある。これがバイアス&lt;/p&gt;&lt;ul&gt;&lt;li&gt;OpenAI ヘルプ「ChatGPT に偏りはありますか？」 &lt;a href="https://help.openai.com/ja-jp/articles/8313359-is-chatgpt-biased"&gt;https://help.openai.com/ja-jp/articles/8313359-is-chatgpt-biased&lt;/a&gt;&lt;/li&gt;&lt;li&gt;総務省「令和6年版 情報通信白書「生成AIが抱える課題」」 &lt;a href="https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r06/html/nd141100.html"&gt;https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r06/html/nd141100.html&lt;/a&gt;&lt;/li&gt;&lt;li&gt;OpenAI Help Center「Is ChatGPT biased?」 &lt;a href="https://help.openai.com/en/articles/8313359-is-chatgpt-biased"&gt;https://help.openai.com/en/articles/8313359-is-chatgpt-biased&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-31:2026-12-31/02</id>
+    <title>Geminiの再生成で、企画のキャッチコピー案を見比べる</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-31-02.html"/>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <summary>企画のキャッチコピー案は、Geminiの再生成で別の案を出して見比べる</summary>
+    <content type="html">&lt;p&gt;結論：企画のキャッチコピー案は、Geminiの再生成で別の案を出して見比べる&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Gemini アプリ ヘルプ「Gemini アプリの回答を再生成する、書き換える（パソコン）」 &lt;a href="https://support.google.com/gemini/answer/14262426?hl=ja&amp;amp;co=GENIE.Platform%3DDesktop"&gt;https://support.google.com/gemini/answer/14262426?hl=ja&amp;amp;co=GENIE.Platform%3DDesktop&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Gemini アプリ ヘルプ「Gemini アプリの回答を再生成する、書き換える（Android）」 &lt;a href="https://support.google.com/gemini/answer/14262426?hl=ja&amp;amp;co=GENIE.Platform%3DAndroid"&gt;https://support.google.com/gemini/answer/14262426?hl=ja&amp;amp;co=GENIE.Platform%3DAndroid&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Gemini Apps Help「Regenerate or modify responses from Gemini Apps（Computer）」 &lt;a href="https://support.google.com/gemini/answer/14262426?hl=en&amp;amp;co=GENIE.Platform%3DDesktop"&gt;https://support.google.com/gemini/answer/14262426?hl=en&amp;amp;co=GENIE.Platform%3DDesktop&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-31:2026-12-31/01</id>
+    <title>ChatGPTの音声入力で、思いついたアイデアを話して箇条書きに</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-31-01.html"/>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <summary>思いついたアイデアは、ChatGPTのマイクで話して、箇条書きに整理してもらう</summary>
+    <content type="html">&lt;p&gt;結論：思いついたアイデアは、ChatGPTのマイクで話して、箇条書きに整理してもらう&lt;/p&gt;&lt;ul&gt;&lt;li&gt;OpenAI ヘルプ「音声入力 - FAQ」 &lt;a href="https://help.openai.com/ja-jp/articles/12168547-voice-dictation-faq"&gt;https://help.openai.com/ja-jp/articles/12168547-voice-dictation-faq&lt;/a&gt;&lt;/li&gt;&lt;li&gt;OpenAI Help Center「Voice Dictation - FAQ」 &lt;a href="https://help.openai.com/en/articles/12168547-voice-dictation-faq"&gt;https://help.openai.com/en/articles/12168547-voice-dictation-faq&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-30:2026-12-30/03</id>
+    <title>フィルターバブル＝おすすめが、自分好みの情報ばかりになる状態</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-30-03.html"/>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <summary>フィルターバブルは、おすすめが自分好みの情報ばかりになる状態</summary>
+    <content type="html">&lt;p&gt;結論：フィルターバブルは、おすすめが自分好みの情報ばかりになる状態&lt;/p&gt;&lt;ul&gt;&lt;li&gt;総務省「令和6年版 情報通信白書「デジタル空間における情報流通の健全性確保に向けた取組」」 &lt;a href="https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r06/html/nd161210.html"&gt;https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r06/html/nd161210.html&lt;/a&gt;&lt;/li&gt;&lt;li&gt;総務省「令和5年版 情報通信白書「フィルターバブル、エコーチェンバー」」 &lt;a href="https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r05/html/nd123120.html"&gt;https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r05/html/nd123120.html&lt;/a&gt;&lt;/li&gt;&lt;li&gt;総務省「令和6年版 情報通信白書「生成AIが抱える課題」」 &lt;a href="https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r06/html/nd141100.html"&gt;https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r06/html/nd141100.html&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-30:2026-12-30/02</id>
+    <title>Geminiで新年会の出欠表を作り、Googleスプレッドシートに書き出す</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-30-02.html"/>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <summary>新年会の出欠表は、Geminiで表を作ってスプレッドシートに書き出す</summary>
+    <content type="html">&lt;p&gt;結論：新年会の出欠表は、Geminiで表を作ってスプレッドシートに書き出す&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Gemini アプリ ヘルプ「Gemini アプリの回答をエクスポートする（パソコン）」 &lt;a href="https://support.google.com/gemini/answer/14184041?hl=ja&amp;amp;co=GENIE.Platform%3DDesktop"&gt;https://support.google.com/gemini/answer/14184041?hl=ja&amp;amp;co=GENIE.Platform%3DDesktop&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Gemini アプリ ヘルプ「Gemini アプリの回答をエクスポートする（Android）」 &lt;a href="https://support.google.com/gemini/answer/14184041?hl=ja&amp;amp;co=GENIE.Platform%3DAndroid"&gt;https://support.google.com/gemini/answer/14184041?hl=ja&amp;amp;co=GENIE.Platform%3DAndroid&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Gemini Apps Help「Export responses from Gemini Apps（Computer）」 &lt;a href="https://support.google.com/gemini/answer/14184041?hl=en&amp;amp;co=GENIE.Platform%3DDesktop"&gt;https://support.google.com/gemini/answer/14184041?hl=en&amp;amp;co=GENIE.Platform%3DDesktop&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-30:2026-12-30/01</id>
+    <title>ChatGPTで、仕事始めの新年の挨拶メールを、トーンを添えて下書き</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-30-01.html"/>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <summary>新年の挨拶メールは、ChatGPTに相手とトーンを書いて頼む</summary>
+    <content type="html">&lt;p&gt;結論：新年の挨拶メールは、ChatGPTに相手とトーンを書いて頼む&lt;/p&gt;&lt;ul&gt;&lt;li&gt;OpenAI ヘルプ「ChatGPT 向けプロンプトエンジニアリングのベストプラクティス」 &lt;a href="https://help.openai.com/ja-jp/articles/10032626-prompt-engineering-best-practices-for-chatgpt"&gt;https://help.openai.com/ja-jp/articles/10032626-prompt-engineering-best-practices-for-chatgpt&lt;/a&gt;&lt;/li&gt;&lt;li&gt;OpenAI Help Center「Prompt engineering best practices for ChatGPT」 &lt;a href="https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt"&gt;https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-29:2026-12-29/03</id>
+    <title>生成AI＝文章や画像、音声などを作り出すAIの呼び名</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-29-03.html"/>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>生成AIは、文章や画像、音声などを作り出すAIの呼び名</summary>
+    <content type="html">&lt;p&gt;結論：生成AIは、文章や画像、音声などを作り出すAIの呼び名&lt;/p&gt;&lt;ul&gt;&lt;li&gt;総務省「令和6年版 情報通信白書「生成AIの急速な進化と普及」」 &lt;a href="https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r06/html/nd131210.html"&gt;https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r06/html/nd131210.html&lt;/a&gt;&lt;/li&gt;&lt;li&gt;総務省「令和6年版 情報通信白書「生成AIが抱える課題」」 &lt;a href="https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r06/html/nd141100.html"&gt;https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r06/html/nd141100.html&lt;/a&gt;&lt;/li&gt;&lt;li&gt;総務省「令和5年版 情報通信白書「生成AIを巡る動向」」 &lt;a href="https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r05/html/nd131310.html"&gt;https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r05/html/nd131310.html&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-29:2026-12-29/02</id>
+    <title>ChatGPTで、初売りの前に仕事用ノートPCの候補を比べる</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-29-02.html"/>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>仕事用ノートPCの買い替えは、ChatGPTに条件を伝えて候補を比べる</summary>
+    <content type="html">&lt;p&gt;結論：仕事用ノートPCの買い替えは、ChatGPTに条件を伝えて候補を比べる&lt;/p&gt;&lt;ul&gt;&lt;li&gt;OpenAI ヘルプ「ChatGPT Search でのショッピング」 &lt;a href="https://help.openai.com/ja-jp/articles/11128490-shopping-with-chatgpt-search"&gt;https://help.openai.com/ja-jp/articles/11128490-shopping-with-chatgpt-search&lt;/a&gt;&lt;/li&gt;&lt;li&gt;OpenAI Help Center「Shopping with ChatGPT Search」 &lt;a href="https://help.openai.com/en/articles/11128490-shopping-with-chatgpt-search"&gt;https://help.openai.com/en/articles/11128490-shopping-with-chatgpt-search&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-29:2026-12-29/01</id>
+    <title>GeminiのCanvasで、仕事始めの会議の議題を下書き</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-29-01.html"/>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>仕事始めの議題はGeminiのCanvasで下書きし、PCでGoogleドキュメントへ</summary>
+    <content type="html">&lt;p&gt;結論：仕事始めの議題はGeminiのCanvasで下書きし、PCでGoogleドキュメントへ&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Gemini アプリ ヘルプ「Canvas でドキュメントやアプリなどを作成する」 &lt;a href="https://support.google.com/gemini/answer/16047321?hl=ja"&gt;https://support.google.com/gemini/answer/16047321?hl=ja&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-28:2026-12-28/03</id>
+    <title>カスタム指示＝ChatGPTに前もって伝えておく、答え方の希望</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-28-03.html"/>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <summary>カスタム指示は、ChatGPTに答えで考えてほしいことを前もって伝える設定</summary>
+    <content type="html">&lt;p&gt;結論：カスタム指示は、ChatGPTに答えで考えてほしいことを前もって伝える設定&lt;/p&gt;&lt;ul&gt;&lt;li&gt;OpenAI ヘルプ「ChatGPT カスタム指示」 &lt;a href="https://help.openai.com/ja-jp/articles/8096356-chatgpt-custom-instructions"&gt;https://help.openai.com/ja-jp/articles/8096356-chatgpt-custom-instructions&lt;/a&gt;&lt;/li&gt;&lt;li&gt;OpenAI Help Center「ChatGPT Custom Instructions」 &lt;a href="https://help.openai.com/en/articles/8096356-chatgpt-custom-instructions"&gt;https://help.openai.com/en/articles/8096356-chatgpt-custom-instructions&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-28:2026-12-28/02</id>
+    <title>Claudeで年末年始の不在通知を下書きし、Gmailに設定する</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-28-02.html"/>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <summary>年末年始の不在通知は、Claudeで下書きしてGmailの不在通知に貼る</summary>
+    <content type="html">&lt;p&gt;結論：年末年始の不在通知は、Claudeで下書きしてGmailの不在通知に貼る&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Gmail ヘルプ「不在時に自動返信を送信する」 &lt;a href="https://support.google.com/mail/answer/25922?hl=ja"&gt;https://support.google.com/mail/answer/25922?hl=ja&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Claude 変更ログ「Claude Opus 5.6 と Claude Sonnet 5.6」 &lt;a href="https://claude.com/ja/changelog/claude-opus-5-6-and-sonnet-5-6"&gt;https://claude.com/ja/changelog/claude-opus-5-6-and-sonnet-5-6&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-28:2026-12-28/01</id>
+    <title>ChatGPTのプロジェクトで、来年の目標を月ごとの行動に分ける</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-28-01.html"/>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <summary>来年の目標はChatGPTのプロジェクトにまとめ、月ごとの行動に分けてもらう</summary>
+    <content type="html">&lt;p&gt;結論：来年の目標はChatGPTのプロジェクトにまとめ、月ごとの行動に分けてもらう&lt;/p&gt;&lt;ul&gt;&lt;li&gt;OpenAI ヘルプ「ChatGPT のプロジェクト」 &lt;a href="https://help.openai.com/ja-jp/articles/10169521-projects-in-chatgpt"&gt;https://help.openai.com/ja-jp/articles/10169521-projects-in-chatgpt&lt;/a&gt;&lt;/li&gt;&lt;li&gt;OpenAI Help Center「Projects in ChatGPT」 &lt;a href="https://help.openai.com/en/articles/10169521-projects-in-chatgpt"&gt;https://help.openai.com/en/articles/10169521-projects-in-chatgpt&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-27:2026-12-27/02</id>
+    <title>フィードバック＝AIの回答に付ける高評価・低評価など</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-27-02.html"/>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>フィードバックは、AIの回答に高評価・低評価などを付けること</summary>
+    <content type="html">&lt;p&gt;結論：フィードバックは、AIの回答に高評価・低評価などを付けること&lt;/p&gt;&lt;ul&gt;&lt;li&gt;OpenAI ヘルプ「How your data is used to improve model performance（日本語版）」 &lt;a href="https://help.openai.com/ja-jp/articles/5722486-how-your-data-is-used-to-improve-model-performance"&gt;https://help.openai.com/ja-jp/articles/5722486-how-your-data-is-used-to-improve-model-performance&lt;/a&gt;&lt;/li&gt;&lt;li&gt;NotebookLM ヘルプ「Gemini Notebook の詳細」 &lt;a href="https://support.google.com/gemininotebook/answer/16164461?hl=ja"&gt;https://support.google.com/gemininotebook/answer/16164461?hl=ja&lt;/a&gt;&lt;/li&gt;&lt;li&gt;OpenAI Help Center「How your data is used to improve model performance」 &lt;a href="https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance"&gt;https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-27:2026-12-27/01</id>
+    <title>Gemini Notebookの音声解説で、読みきれない資料を移動中に聞く</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-27-01.html"/>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>読みきれない資料は、Gemini Notebookの音声解説にして移動中に聞く</summary>
+    <content type="html">&lt;p&gt;結論：読みきれない資料は、Gemini Notebookの音声解説にして移動中に聞く&lt;/p&gt;&lt;ul&gt;&lt;li&gt;NotebookLM ヘルプ「Gemini Notebook で音声解説を生成する」 &lt;a href="https://support.google.com/gemininotebook/answer/16212820?hl=ja"&gt;https://support.google.com/gemininotebook/answer/16212820?hl=ja&lt;/a&gt;&lt;/li&gt;&lt;li&gt;NotebookLM ヘルプ「Gemini Notebook の詳細」 &lt;a href="https://support.google.com/gemininotebook/answer/16164461?hl=ja"&gt;https://support.google.com/gemininotebook/answer/16164461?hl=ja&lt;/a&gt;&lt;/li&gt;&lt;li&gt;NotebookLM ヘルプ「Gemini Notebook の使用量上限を管理する」 &lt;a href="https://support.google.com/gemininotebook/answer/17670842?hl=ja"&gt;https://support.google.com/gemininotebook/answer/17670842?hl=ja&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai_breakingnews_1,2026-12-25:2026-12-25/02</id>
+    <title>GeminiのDeep Researchで、年明けの企画会議の下調べ</title>
+    <link href="https://ai-breakingnews.github.io/posts/2026-12-25-02.html"/>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>年明けの企画の下調べは、GeminiのDeep Researchにレポートの下書きを任せる</summary>
+    <content type="html">&lt;p&gt;結論：年明けの企画の下調べは、GeminiのDeep Researchにレポートの下書きを任せる&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Gemini アプリ ヘルプ「Gemini アプリで Deep Research を利用する」 &lt;a href="https://support.google.com/gemini/answer/15719111?hl=ja"&gt;https://support.google.com/gemini/answer/15719111?hl=ja&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Google「Gemini Deep Research」 &lt;a href="https://gemini.google/jp/overview/deep-research/?hl=ja"&gt;https://gemini.google/jp/overview/deep-research/?hl=ja&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Google Japan Blog「Gemini Advanced の新機能 Deep Research が日本語でも公開」 &lt;a href="https://blog.google/intl/ja-jp/company-news/technology/gemini-advanced-deep-research/"&gt;https://blog.google/intl/ja-jp/company-news/technology/gemini-advanced-deep-research/&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;※AIを活用して作成&lt;/p&gt;</content>
+  </entry>
+</feed>

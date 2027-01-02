@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プロンプトインジェクション＝AIをだます隠れた命令｜AIのキホン</title>
+<meta name="description" content="プロンプトインジェクションは、ページやメールに隠した命令でAIをだます手口">
+<link rel="canonical" href="https://ai-breakingnews.github.io/posts/2026-12-01-03.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="プロンプトインジェクション＝AIをだます隠れた命令｜AIのキホン">
+<meta property="og:description" content="プロンプトインジェクションは、ページやメールに隠した命令でAIをだます手口">
+<meta property="og:url" content="https://ai-breakingnews.github.io/posts/2026-12-01-03.html">
+<meta property="og:image" content="https://ai-breakingnews.github.io/assets/icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "プロンプトインジェクション＝AIをだます隠れた命令", "description": "プロンプトインジェクションは、ページやメールに隠した命令でAIをだます手口", "datePublished": "2026-12-01", "inLanguage": "ja", "author": {"@type": "Organization", "name": "最新AIニュース"}, "mainEntityOfPage": "https://ai-breakingnews.github.io/posts/2026-12-01-03.html"}</script>
+<style>
+:root { --ink: #1d1f2b; --sub: #5b5f73; --bg: #fbfaf6; --card: #ffffff; --line: #e7e4da; --accent: #FFD23F; }
+@media (prefers-color-scheme: dark) { :root { --ink: #f1f1f4; --sub: #b3b6c6; --bg: #14161f; --card: #1d2030; --line: #2c3045; } }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Hiragino Sans", "Noto Sans JP", system-ui, sans-serif; line-height: 1.8; }
+main { max-width: 680px; margin: 0 auto; padding: 20px 16px 48px; }
+.chip { display: inline-block; color: #fff; background: #2F6FE0; font-weight: 700; font-size: .8rem; padding: 2px 10px; border-radius: 999px; }
+.tag { display: inline-block; background: #fff; border: 2px solid; font-weight: 700; font-size: .78rem; padding: 0 9px; border-radius: 999px; }
+.date { color: var(--sub); font-size: .85rem; }
+h1 { font-size: 1.35rem; margin: 8px 0 4px; }
+.lead { color: var(--sub); }
+h2 { font-size: 1.05rem; margin: 26px 0 6px; border-left: 6px solid #2F6FE0; padding-left: 10px; }
+p { margin: 4px 0; }
+pre { white-space: pre-wrap; word-break: break-word; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px; }
+.btn, .copy { display: inline-block; margin: 8px 8px 0 0; font-weight: 700; text-decoration: none; padding: 10px 14px; border-radius: 12px; border: 2px solid var(--line); background: var(--card); color: var(--ink); cursor: pointer; font-size: .95rem; }
+ul { padding-left: 1.2em; } li a { color: var(--sub); word-break: break-all; }
+footer { color: var(--sub); font-size: .8rem; margin-top: 32px; }
+textarea { position: absolute; left: -9999px; }
+</style>
+</head>
+<body>
+<main>
+<p><span class="chip">AIのキホン</span>  <span class="date">2026-12-01</span></p>
+<h1>プロンプトインジェクション＝AIをだます隠れた命令</h1>
+<p class="lead">【AIのキホン】 プロンプトインジェクションとは？ AIをだます隠れた命令
+ページやメールに仕込まれた命令に、AIが従ってしまうことも。任せる前に知りたい守り方</p>
+<a class="btn" href="https://www.instagram.com/reel/DgZgIh6tUi6/" rel="noopener">Instagram で動画を見る</a>
+<h2>ひとことで</h2>
+<p>プロンプトインジェクションは、ページやメールに隠した命令でAIをだます手口</p>
+<h2>たとえば</h2>
+<p>〈AIにメールの返信を任せる〉</p>
+<p>知らないと：『メールを見て対応して』と丸投げし、隠れた命令に従うおそれ</p>
+<p>知っていると：返す相手と内容を具体的に頼み、確認が出たら中身を見る</p>
+<p>〈AIに物件探しを頼む〉</p>
+<p>知らないと：命令入りの物件を勧められ、うのみにして選んでしまう</p>
+<p>知っていると：条件に合うか元のページで確かめ、自分で決める</p>
+<h2>しくみ</h2>
+<p>・ページ・メール・文書に、AIへの命令がこっそり隠されることも</p>
+<p>・だまされたAIが、頼んでいないことをして情報が漏れるおそれ</p>
+<p>・OpenAIやAnthropicも対策中だが、リスクはゼロではない</p>
+<h2>今日からできること</h2>
+<p>1. 頼むことは具体的に。『全部任せる』は避ける</p>
+<p>2. 確認が出たら、送る中身や相手をよく見てから許可</p>
+<p>3. 話がずれる・予定外のサイトを開くなら、すぐ止める</p>
+<h2>気をつけたいこと</h2>
+<p>・銀行・医療など大事なサイトは、AIに触らせないか横で見守る</p>
+<p>・安全のしくみや使える機能は、サービスやプランで異なる</p>
+<p>・詳しくは、使っているAIサービスの公式の案内を確認</p>
+<h2>出典</h2>
+<ul><li><a href="https://openai.com/ja-JP/index/prompt-injections/" rel="noopener nofollow">OpenAI公式サイト「プロンプトインジェクションの理解：フロンティアのセキュリティ上の課題」</a></li><li><a href="https://support.claude.com/ja/articles/12902428-using-claude-in-chrome-safely" rel="noopener nofollow">Anthropicヘルプセンター「Chromeで安全にClaudeを使用する」</a></li></ul>
+<button type="button" class="copy" data-target="note">note に貼る用の本文をコピー</button>
+<textarea id="note" readonly>【AIのキホン】
+プロンプトインジェクションとは？ AIをだます隠れた命令
+ページやメールに仕込まれた命令に、AIが従ってしまうことも。任せる前に知りたい守り方
+
+■ ひとことで
+プロンプトインジェクションは、ページやメールに隠した命令でAIをだます手口
+
+■ たとえば
+〈AIにメールの返信を任せる〉
+知らないと：『メールを見て対応して』と丸投げし、隠れた命令に従うおそれ
+知っていると：返す相手と内容を具体的に頼み、確認が出たら中身を見る
+〈AIに物件探しを頼む〉
+知らないと：命令入りの物件を勧められ、うのみにして選んでしまう
+知っていると：条件に合うか元のページで確かめ、自分で決める
+
+■ しくみ
+・ページ・メール・文書に、AIへの命令がこっそり隠されることも
+・だまされたAIが、頼んでいないことをして情報が漏れるおそれ
+・OpenAIやAnthropicも対策中だが、リスクはゼロではない
+
+■ 今日からできること
+1. 頼むことは具体的に。『全部任せる』は避ける
+2. 確認が出たら、送る中身や相手をよく見てから許可
+3. 話がずれる・予定外のサイトを開くなら、すぐ止める
+
+■ 気をつけたいこと
+・銀行・医療など大事なサイトは、AIに触らせないか横で見守る
+・安全のしくみや使える機能は、サービスやプランで異なる
+・詳しくは、使っているAIサービスの公式の案内を確認
+
+■ 出典
+・OpenAI公式サイト「プロンプトインジェクションの理解：フロンティアのセキュリティ上の課題」
+https://openai.com/ja-JP/index/prompt-injections/
+・Anthropicヘルプセンター「Chromeで安全にClaudeを使用する」
+https://support.claude.com/ja/articles/12902428-using-claude-in-chrome-safely
+
+■ 動画で見る（Instagram）
+https://www.instagram.com/reel/DgZgIh6tUi6/
+
+※AIを活用して作成し、出典を確認して公開しています。2026-12-01 時点の情報です。
+毎日の投稿は Instagram @ai_breakingnews_1 で配信しています。
+https://ai-breakingnews.github.io/posts/2026-12-01-03.html</textarea>
+<footer>
+<p>※この記事は AI を活用して作成し、出典を確認して公開しています。2026-12-01 時点の情報です。最新の状況は出典をご確認ください。</p>
+<p><a href="../">← 最新AIニュース のトップへ</a> ／ <a href="../privacy.html">プライバシーポリシー</a></p>
+</footer>
+</main>
+<script>
+document.querySelectorAll("button.copy").forEach(function (b) {
+  b.addEventListener("click", function () {
+    var t = document.getElementById(b.dataset.target);
+    if (!t || !navigator.clipboard) return;
+    navigator.clipboard.writeText(t.value || t.textContent).then(function () { b.textContent = "コピーしました"; });
+  });
+});
+</script>
+</body>
+</html>

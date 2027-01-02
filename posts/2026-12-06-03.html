@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>コンテキストウィンドウ＝Claudeが1つのチャットで扱える量（長さの上限）｜AIのキホン</title>
+<meta name="description" content="Claudeの上限は2種類。長さの上限はコンテキストウィンドウで決まる">
+<link rel="canonical" href="https://ai-breakingnews.github.io/posts/2026-12-06-03.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="コンテキストウィンドウ＝Claudeが1つのチャットで扱える量（長さの上限）｜AIのキホン">
+<meta property="og:description" content="Claudeの上限は2種類。長さの上限はコンテキストウィンドウで決まる">
+<meta property="og:url" content="https://ai-breakingnews.github.io/posts/2026-12-06-03.html">
+<meta property="og:image" content="https://ai-breakingnews.github.io/assets/icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "コンテキストウィンドウ＝Claudeが1つのチャットで扱える量（長さの上限）", "description": "Claudeの上限は2種類。長さの上限はコンテキストウィンドウで決まる", "datePublished": "2026-12-06", "inLanguage": "ja", "author": {"@type": "Organization", "name": "最新AIニュース"}, "mainEntityOfPage": "https://ai-breakingnews.github.io/posts/2026-12-06-03.html"}</script>
+<style>
+:root { --ink: #1d1f2b; --sub: #5b5f73; --bg: #fbfaf6; --card: #ffffff; --line: #e7e4da; --accent: #FFD23F; }
+@media (prefers-color-scheme: dark) { :root { --ink: #f1f1f4; --sub: #b3b6c6; --bg: #14161f; --card: #1d2030; --line: #2c3045; } }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Hiragino Sans", "Noto Sans JP", system-ui, sans-serif; line-height: 1.8; }
+main { max-width: 680px; margin: 0 auto; padding: 20px 16px 48px; }
+.chip { display: inline-block; color: #fff; background: #2F6FE0; font-weight: 700; font-size: .8rem; padding: 2px 10px; border-radius: 999px; }
+.tag { display: inline-block; background: #fff; border: 2px solid; font-weight: 700; font-size: .78rem; padding: 0 9px; border-radius: 999px; }
+.date { color: var(--sub); font-size: .85rem; }
+h1 { font-size: 1.35rem; margin: 8px 0 4px; }
+.lead { color: var(--sub); }
+h2 { font-size: 1.05rem; margin: 26px 0 6px; border-left: 6px solid #2F6FE0; padding-left: 10px; }
+p { margin: 4px 0; }
+pre { white-space: pre-wrap; word-break: break-word; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px; }
+.btn, .copy { display: inline-block; margin: 8px 8px 0 0; font-weight: 700; text-decoration: none; padding: 10px 14px; border-radius: 12px; border: 2px solid var(--line); background: var(--card); color: var(--ink); cursor: pointer; font-size: .95rem; }
+ul { padding-left: 1.2em; } li a { color: var(--sub); word-break: break-all; }
+footer { color: var(--sub); font-size: .8rem; margin-top: 32px; }
+textarea { position: absolute; left: -9999px; }
+</style>
+</head>
+<body>
+<main>
+<p><span class="chip">AIのキホン</span> <span class="tag" style="color:#7048E8;border-color:#7048E8">主要AI</span> <span class="date">2026-12-06</span></p>
+<h1>コンテキストウィンドウ＝Claudeが1つのチャットで扱える量（長さの上限）</h1>
+<p class="lead">【AIのキホン｜主要AI】 コンテキストウィンドウとは？Claudeの2種類の上限
+上限が来たら、待つ？新しいチャット？違いを知ると、どうすればいいか分かります</p>
+<a class="btn" href="https://www.instagram.com/reel/DgmYt4ChXk5/" rel="noopener">Instagram で動画を見る</a>
+<h2>ひとことで</h2>
+<p>Claudeの上限は2種類。長さの上限はコンテキストウィンドウで決まる</p>
+<h2>たとえば</h2>
+<p>〈長いチャットで相談〉</p>
+<p>知らないと：1つの長いチャットを、ずっと使い続ける</p>
+<p>知っていると：長いチャットで使用量の上限が近いなら、新しいチャットへ</p>
+<p>〈何度も使う資料〉</p>
+<p>知らないと：質問のたびに、同じ資料を貼り直す</p>
+<p>知っていると：資料はプロジェクトに入れて使う</p>
+<h2>しくみ</h2>
+<p>・使用量の上限: 一定の期間に使える量。使う量は会話の長さなどで変わる</p>
+<p>・長さの上限: 1つのチャットで扱える量（コンテキストウィンドウ）</p>
+<p>・コンテキストウィンドウの大きさはモデルで違い、トークンで数える</p>
+<h2>今日からできること</h2>
+<p>1. 使用量の上限に達したら、リセットを待つかアップグレード</p>
+<p>2. 長さの上限に達したら、新しいチャットかプロジェクトを使う</p>
+<p>3. 有料プランは、設定で今のセッションの使用量と残り時間を見る</p>
+<h2>気をつけたいこと</h2>
+<p>・これはClaudeのヘルプの説明。ほかのAIは各社の案内を確認</p>
+<p>・上限の量はプランやモデルで違い、変わることもある</p>
+<p>・長い会話の自動の要約は、コード実行が有効で、長さの上限が近いときに働く</p>
+<h2>出典</h2>
+<ul><li><a href="https://support.claude.com/ja/articles/11647753-how-do-usage-and-length-limits-work" rel="noopener nofollow">Anthropic ヘルプセンター「使用量と長さの制限はどのように機能しますか？」</a></li><li><a href="https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work" rel="noopener nofollow">Claude Help Center（Anthropic）「How do usage and length limits work?（英語の原文）」</a></li><li><a href="https://support.claude.com/ja/articles/8606394-how-large-is-the-context-window-on-paid-claude-plans" rel="noopener nofollow">Anthropic ヘルプセンター「有料のClaudeプランのコンテキストウィンドウはどのくらい大きいですか？」</a></li><li><a href="https://support.claude.com/ja/articles/9797557-usage-limit-best-practices" rel="noopener nofollow">Anthropic ヘルプセンター「使用制限のベストプラクティス」</a></li></ul>
+<button type="button" class="copy" data-target="note">note に貼る用の本文をコピー</button>
+<textarea id="note" readonly>【AIのキホン｜主要AI】
+コンテキストウィンドウとは？Claudeの2種類の上限
+上限が来たら、待つ？新しいチャット？違いを知ると、どうすればいいか分かります
+
+■ ひとことで
+Claudeの上限は2種類。長さの上限はコンテキストウィンドウで決まる
+
+■ たとえば
+〈長いチャットで相談〉
+知らないと：1つの長いチャットを、ずっと使い続ける
+知っていると：長いチャットで使用量の上限が近いなら、新しいチャットへ
+〈何度も使う資料〉
+知らないと：質問のたびに、同じ資料を貼り直す
+知っていると：資料はプロジェクトに入れて使う
+
+■ しくみ
+・使用量の上限: 一定の期間に使える量。使う量は会話の長さなどで変わる
+・長さの上限: 1つのチャットで扱える量（コンテキストウィンドウ）
+・コンテキストウィンドウの大きさはモデルで違い、トークンで数える
+
+■ 今日からできること
+1. 使用量の上限に達したら、リセットを待つかアップグレード
+2. 長さの上限に達したら、新しいチャットかプロジェクトを使う
+3. 有料プランは、設定で今のセッションの使用量と残り時間を見る
+
+■ 気をつけたいこと
+・これはClaudeのヘルプの説明。ほかのAIは各社の案内を確認
+・上限の量はプランやモデルで違い、変わることもある
+・長い会話の自動の要約は、コード実行が有効で、長さの上限が近いときに働く
+
+■ 出典
+・Anthropic ヘルプセンター「使用量と長さの制限はどのように機能しますか？」
+https://support.claude.com/ja/articles/11647753-how-do-usage-and-length-limits-work
+・Claude Help Center（Anthropic）「How do usage and length limits work?（英語の原文）」
+https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work
+・Anthropic ヘルプセンター「有料のClaudeプランのコンテキストウィンドウはどのくらい大きいですか？」
+https://support.claude.com/ja/articles/8606394-how-large-is-the-context-window-on-paid-claude-plans
+
+■ 動画で見る（Instagram）
+https://www.instagram.com/reel/DgmYt4ChXk5/
+
+※AIを活用して作成し、出典を確認して公開しています。2026-12-06 時点の情報です。
+毎日の投稿は Instagram @ai_breakingnews_1 で配信しています。
+https://ai-breakingnews.github.io/posts/2026-12-06-03.html</textarea>
+<footer>
+<p>※この記事は AI を活用して作成し、出典を確認して公開しています。2026-12-06 時点の情報です。最新の状況は出典をご確認ください。</p>
+<p><a href="../">← 最新AIニュース のトップへ</a> ／ <a href="../privacy.html">プライバシーポリシー</a></p>
+</footer>
+</main>
+<script>
+document.querySelectorAll("button.copy").forEach(function (b) {
+  b.addEventListener("click", function () {
+    var t = document.getElementById(b.dataset.target);
+    if (!t || !navigator.clipboard) return;
+    navigator.clipboard.writeText(t.value || t.textContent).then(function () { b.textContent = "コピーしました"; });
+  });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Designで、年末年始の休業案内のたたき台を作る｜AI活用レシピ</title>
+<meta name="description" content="Claudeに休業の期間を伝えてデザインを頼むと、休業案内のたたき台ができる">
+<link rel="canonical" href="https://ai-breakingnews.github.io/posts/2026-12-14-02.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Claude Designで、年末年始の休業案内のたたき台を作る｜AI活用レシピ">
+<meta property="og:description" content="Claudeに休業の期間を伝えてデザインを頼むと、休業案内のたたき台ができる">
+<meta property="og:url" content="https://ai-breakingnews.github.io/posts/2026-12-14-02.html">
+<meta property="og:image" content="https://ai-breakingnews.github.io/assets/icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Claude Designで、年末年始の休業案内のたたき台を作る", "description": "Claudeに休業の期間を伝えてデザインを頼むと、休業案内のたたき台ができる", "datePublished": "2026-12-14", "inLanguage": "ja", "author": {"@type": "Organization", "name": "最新AIニュース"}, "mainEntityOfPage": "https://ai-breakingnews.github.io/posts/2026-12-14-02.html"}</script>
+<style>
+:root { --ink: #1d1f2b; --sub: #5b5f73; --bg: #fbfaf6; --card: #ffffff; --line: #e7e4da; --accent: #FFD23F; }
+@media (prefers-color-scheme: dark) { :root { --ink: #f1f1f4; --sub: #b3b6c6; --bg: #14161f; --card: #1d2030; --line: #2c3045; } }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Hiragino Sans", "Noto Sans JP", system-ui, sans-serif; line-height: 1.8; }
+main { max-width: 680px; margin: 0 auto; padding: 20px 16px 48px; }
+.chip { display: inline-block; color: #fff; background: #0E9F57; font-weight: 700; font-size: .8rem; padding: 2px 10px; border-radius: 999px; }
+.tag { display: inline-block; background: #fff; border: 2px solid; font-weight: 700; font-size: .78rem; padding: 0 9px; border-radius: 999px; }
+.date { color: var(--sub); font-size: .85rem; }
+h1 { font-size: 1.35rem; margin: 8px 0 4px; }
+.lead { color: var(--sub); }
+h2 { font-size: 1.05rem; margin: 26px 0 6px; border-left: 6px solid #0E9F57; padding-left: 10px; }
+p { margin: 4px 0; }
+pre { white-space: pre-wrap; word-break: break-word; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px; }
+.btn, .copy { display: inline-block; margin: 8px 8px 0 0; font-weight: 700; text-decoration: none; padding: 10px 14px; border-radius: 12px; border: 2px solid var(--line); background: var(--card); color: var(--ink); cursor: pointer; font-size: .95rem; }
+ul { padding-left: 1.2em; } li a { color: var(--sub); word-break: break-all; }
+footer { color: var(--sub); font-size: .8rem; margin-top: 32px; }
+textarea { position: absolute; left: -9999px; }
+</style>
+</head>
+<body>
+<main>
+<p><span class="chip">AI活用レシピ</span> <span class="tag" style="color:#7048E8;border-color:#7048E8">主要AI</span> <span class="date">2026-12-14</span></p>
+<h1>Claude Designで、年末年始の休業案内のたたき台を作る</h1>
+<p class="lead">【AI活用レシピ｜主要AI】 Claude Designの使い方。年末年始の休業案内を作る
+パソコンのClaudeで頼むと、Freeプランも含め、会話の横にたたき台ができる</p>
+<a class="btn" href="https://www.instagram.com/reel/Dg6YqY_TPy7/" rel="noopener">Instagram で動画を見る</a>
+<h2>結論</h2>
+<p>Claudeに休業の期間を伝えてデザインを頼むと、休業案内のたたき台ができる</p>
+<h2>こんな場面で</h2>
+<p>〈お店の入口の貼り紙〉</p>
+<p>これまで：白紙から文字と飾りを並べて、レイアウトに迷う</p>
+<p>これから：Claudeのたたき台を直し、PDFにして印刷する</p>
+<p>〈毎年の休業の貼り紙〉</p>
+<p>これまで：去年の貼り紙を探して、日付だけ書き換える</p>
+<p>これから：期間を伝え、別のレイアウトを2〜3個頼んで選ぶ</p>
+<h2>使う機能</h2>
+<p>・Freeプランも含む各プランで、既定で使える</p>
+<p>・会話で頼むか、入力欄の「出力」から「デザイン」を選ぶ</p>
+<p>・右上の「エクスポート」から、PDFなどに書き出せる</p>
+<h2>やり方</h2>
+<p>1. パソコンのClaudeで、休業案内のデザインを頼む</p>
+<p>2. 気になる所は、会話かキャンバスで直す</p>
+<p>3. 右上の「エクスポート」からPDFで保存</p>
+<h2>コピーして使えるプロンプト（【 】を書き換えて使ってください）</h2>
+<pre id="prompt">あなたはお店の告知物のデザイナーです。
+次の内容で、店の入口に貼る年末年始の休業案内をデザインしてください。
+
+・店名：【店名】
+・休業する日：【休業の期間】
+・営業を再開する日：【再開日】
+・ひとこと：【例 来年もよろしくお願いします】
+・読む人：通りがかりのお客さん。日付を大きく
+・書いていない情報は足さない
+・別のレイアウトも2〜3個見せる</pre>
+<button type="button" class="copy" data-target="prompt">プロンプトをコピー</button>
+<h2>注意点</h2>
+<p>・日付・曜日・連絡先とPDFの大きさは、貼る前に確かめる</p>
+<p>・スマホのアプリでは、結果をあとでアーティファクトタブで見る</p>
+<p>・出したくない個人の電話番号などは入れない</p>
+<h2>出典</h2>
+<ul><li><a href="https://support.claude.com/ja/articles/14604416-get-started-with-claude-design" rel="noopener nofollow">Anthropic ヘルプセンター「Claude Designを始める」</a></li><li><a href="https://claude.com/changelog/claude-design-has-moved-into-claude" rel="noopener nofollow">Claude 変更履歴「Claude Design が Claude に統合されました」</a></li><li><a href="https://support.claude.com/en/articles/14604416-get-started-with-claude-design" rel="noopener nofollow">Claude Help Center「Get started with Claude Design」</a></li></ul>
+<button type="button" class="copy" data-target="note">note に貼る用の本文をコピー</button>
+<textarea id="note" readonly>【AI活用レシピ｜主要AI】
+Claude Designの使い方。年末年始の休業案内を作る
+パソコンのClaudeで頼むと、Freeプランも含め、会話の横にたたき台ができる
+
+■ 結論
+Claudeに休業の期間を伝えてデザインを頼むと、休業案内のたたき台ができる
+
+■ こんな場面で
+〈お店の入口の貼り紙〉
+これまで：白紙から文字と飾りを並べて、レイアウトに迷う
+これから：Claudeのたたき台を直し、PDFにして印刷する
+〈毎年の休業の貼り紙〉
+これまで：去年の貼り紙を探して、日付だけ書き換える
+これから：期間を伝え、別のレイアウトを2〜3個頼んで選ぶ
+
+■ 使う機能
+・Freeプランも含む各プランで、既定で使える
+・会話で頼むか、入力欄の「出力」から「デザイン」を選ぶ
+・右上の「エクスポート」から、PDFなどに書き出せる
+
+■ やり方
+1. パソコンのClaudeで、休業案内のデザインを頼む
+2. 気になる所は、会話かキャンバスで直す
+3. 右上の「エクスポート」からPDFで保存
+
+■ コピーして使えるプロンプト（【 】を書き換えて使ってください）
+あなたはお店の告知物のデザイナーです。
+次の内容で、店の入口に貼る年末年始の休業案内をデザインしてください。
+
+・店名：【店名】
+・休業する日：【休業の期間】
+・営業を再開する日：【再開日】
+・ひとこと：【例 来年もよろしくお願いします】
+・読む人：通りがかりのお客さん。日付を大きく
+・書いていない情報は足さない
+・別のレイアウトも2〜3個見せる
+
+■ 注意点
+・日付・曜日・連絡先とPDFの大きさは、貼る前に確かめる
+・スマホのアプリでは、結果をあとでアーティファクトタブで見る
+・出したくない個人の電話番号などは入れない
+
+■ 出典
+・Anthropic ヘルプセンター「Claude Designを始める」
+https://support.claude.com/ja/articles/14604416-get-started-with-claude-design
+・Claude 変更履歴「Claude Design が Claude に統合されました」
+https://claude.com/changelog/claude-design-has-moved-into-claude
+・Claude Help Center「Get started with Claude Design」
+https://support.claude.com/en/articles/14604416-get-started-with-claude-design
+
+■ 動画で見る（Instagram）
+https://www.instagram.com/reel/Dg6YqY_TPy7/
+
+※AIを活用して作成し、出典を確認して公開しています。2026-12-14 時点の情報です。
+毎日の投稿は Instagram @ai_breakingnews_1 で配信しています。
+https://ai-breakingnews.github.io/posts/2026-12-14-02.html</textarea>
+<footer>
+<p>※この記事は AI を活用して作成し、出典を確認して公開しています。2026-12-14 時点の情報です。最新の状況は出典をご確認ください。</p>
+<p><a href="../">← 最新AIニュース のトップへ</a> ／ <a href="../privacy.html">プライバシーポリシー</a></p>
+</footer>
+</main>
+<script>
+document.querySelectorAll("button.copy").forEach(function (b) {
+  b.addEventListener("click", function () {
+    var t = document.getElementById(b.dataset.target);
+    if (!t || !navigator.clipboard) return;
+    navigator.clipboard.writeText(t.value || t.textContent).then(function () { b.textContent = "コピーしました"; });
+  });
+});
+</script>
+</body>
+</html>
